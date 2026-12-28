@@ -1,8 +1,8 @@
 {
-  "fetched_at": "2026-12-28T04:13:45.666516+08:00",
-  "fetched_at_utc": "2026-12-27T20:13:45.666523+00:00",
+  "fetched_at": "2026-12-28T09:45:12.428066+08:00",
+  "fetched_at_utc": "2026-12-28T01:45:12.428076+00:00",
   "date": "2026-12-28",
-  "time": "04:13:45",
+  "time": "09:45:12",
   "source_status": [
     {
       "name": "东方财富-财经",
@@ -50,7 +50,7 @@
       "name": "第一财经",
       "url": "https://www.yicai.com/news/",
       "type": "财经媒体",
-      "items_count": 19,
+      "items_count": 18,
       "ok": true
     },
     {
@@ -99,8 +99,8 @@
       "name": "证监会",
       "url": "https://www.csrc.gov.cn/csrc/c100028/zfxxgk_zdgk.shtml",
       "type": "监管机构",
-      "items_count": 30,
-      "ok": true
+      "items_count": 0,
+      "ok": false
     },
     {
       "name": "财政部",
@@ -510,17 +510,32 @@
       "board_subtitle": "日排行",
       "items": [
         {
-          "id": "b3c15ff95a3d1391",
-          "title": "首个中国金融系统案例！50多家第三方支付遭黑客AI入侵，高盛此前警告“AI网安税”",
-          "url": "https://wallstreetcn.com/articles/3788979",
+          "id": "01a6cc1bf5c66951",
+          "title": "本周重磅日程：美联储纪要、中国PMI、特朗普签署芯片法案的最后期限",
+          "url": "https://wallstreetcn.com/articles/3788982",
           "source": "今日热榜-华尔街见闻",
           "source_type": "热榜",
           "rank": 1,
-          "extra": "20.1万",
+          "extra": "9.8万",
           "heat": {
-            "value": 201000,
+            "value": 98000,
             "unit": "万",
-            "raw": "20.1万"
+            "raw": "9.8万"
+          },
+          "published_at": ""
+        },
+        {
+          "id": "0fa5ed366a2bf1dd",
+          "title": "华尔街见闻早餐FM-Radio | 2026年12月28日",
+          "url": "https://wallstreetcn.com/articles/3788963",
+          "source": "今日热榜-华尔街见闻",
+          "source_type": "热榜",
+          "rank": 2,
+          "extra": "9.0万",
+          "heat": {
+            "value": 90000,
+            "unit": "万",
+            "raw": "9.0万"
           },
           "published_at": ""
         },
@@ -530,12 +545,12 @@
           "url": "https://wallstreetcn.com/articles/3788987",
           "source": "今日热榜-华尔街见闻",
           "source_type": "热榜",
-          "rank": 2,
-          "extra": "6.7万",
+          "rank": 3,
+          "extra": "8.4万",
           "heat": {
-            "value": 67000,
+            "value": 84000,
             "unit": "万",
-            "raw": "6.7万"
+            "raw": "8.4万"
           },
           "published_at": ""
         },
@@ -545,42 +560,12 @@
           "url": "https://wallstreetcn.com/articles/3788985",
           "source": "今日热榜-华尔街见闻",
           "source_type": "热榜",
-          "rank": 3,
-          "extra": "6.4万",
-          "heat": {
-            "value": 64000,
-            "unit": "万",
-            "raw": "6.4万"
-          },
-          "published_at": ""
-        },
-        {
-          "id": "c100222fa802cdf6",
-          "title": "下周重磅日程：美联储纪要、中国PMI、特朗普签署芯片法案的最后期限",
-          "url": "https://wallstreetcn.com/articles/3788982",
-          "source": "今日热榜-华尔街见闻",
-          "source_type": "热榜",
           "rank": 4,
-          "extra": "6.2万",
+          "extra": "8.0万",
           "heat": {
-            "value": 62000,
+            "value": 80000,
             "unit": "万",
-            "raw": "6.2万"
-          },
-          "published_at": ""
-        },
-        {
-          "id": "f5f1dc495f4fa1d1",
-          "title": "摩根大通算出AI巨头9300亿美元现金流黑洞，填坑竟要靠SpaceX？",
-          "url": "https://wallstreetcn.com/articles/3788988",
-          "source": "今日热榜-华尔街见闻",
-          "source_type": "热榜",
-          "rank": 5,
-          "extra": "4.4万",
-          "heat": {
-            "value": 44000,
-            "unit": "万",
-            "raw": "4.4万"
+            "raw": "8.0万"
           },
           "published_at": ""
         },
@@ -590,42 +575,27 @@
           "url": "https://wallstreetcn.com/articles/3788996",
           "source": "今日热榜-华尔街见闻",
           "source_type": "热榜",
+          "rank": 5,
+          "extra": "5.7万",
+          "heat": {
+            "value": 57000,
+            "unit": "万",
+            "raw": "5.7万"
+          },
+          "published_at": ""
+        },
+        {
+          "id": "f5f1dc495f4fa1d1",
+          "title": "摩根大通算出AI巨头9300亿美元现金流黑洞，填坑竟要靠SpaceX？",
+          "url": "https://wallstreetcn.com/articles/3788988",
+          "source": "今日热榜-华尔街见闻",
+          "source_type": "热榜",
           "rank": 6,
-          "extra": "4.0万",
+          "extra": "5.4万",
           "heat": {
-            "value": 40000,
+            "value": 54000,
             "unit": "万",
-            "raw": "4.0万"
-          },
-          "published_at": ""
-        },
-        {
-          "id": "5f3056424aae0c5b",
-          "title": "2027年，当美国新数据中心受阻，谁将受益？",
-          "url": "https://wallstreetcn.com/articles/3788980",
-          "source": "今日热榜-华尔街见闻",
-          "source_type": "热榜",
-          "rank": 7,
-          "extra": "3.6万",
-          "heat": {
-            "value": 36000,
-            "unit": "万",
-            "raw": "3.6万"
-          },
-          "published_at": ""
-        },
-        {
-          "id": "64b76e4989737895",
-          "title": "2027年全球市场最密集的考验，就在3月中旬至4月底",
-          "url": "https://wallstreetcn.com/articles/3788991",
-          "source": "今日热榜-华尔街见闻",
-          "source_type": "热榜",
-          "rank": 8,
-          "extra": "3.2万",
-          "heat": {
-            "value": 32000,
-            "unit": "万",
-            "raw": "3.2万"
+            "raw": "5.4万"
           },
           "published_at": ""
         },
@@ -635,27 +605,57 @@
           "url": "https://wallstreetcn.com/articles/3788995",
           "source": "今日热榜-华尔街见闻",
           "source_type": "热榜",
-          "rank": 9,
-          "extra": "3.2万",
+          "rank": 7,
+          "extra": "4.6万",
           "heat": {
-            "value": 32000,
+            "value": 46000,
             "unit": "万",
-            "raw": "3.2万"
+            "raw": "4.6万"
           },
           "published_at": ""
         },
         {
-          "id": "4b7a164b847bd548",
-          "title": "A股跨年行情缺席的那些年，发生了什么？",
-          "url": "https://wallstreetcn.com/articles/3788993",
+          "id": "5f3056424aae0c5b",
+          "title": "2027年，当美国新数据中心受阻，谁将受益？",
+          "url": "https://wallstreetcn.com/articles/3788980",
+          "source": "今日热榜-华尔街见闻",
+          "source_type": "热榜",
+          "rank": 8,
+          "extra": "4.2万",
+          "heat": {
+            "value": 42000,
+            "unit": "万",
+            "raw": "4.2万"
+          },
+          "published_at": ""
+        },
+        {
+          "id": "64b76e4989737895",
+          "title": "2027年全球市场最密集的考验，就在3月中旬至4月底",
+          "url": "https://wallstreetcn.com/articles/3788991",
+          "source": "今日热榜-华尔街见闻",
+          "source_type": "热榜",
+          "rank": 9,
+          "extra": "4.2万",
+          "heat": {
+            "value": 42000,
+            "unit": "万",
+            "raw": "4.2万"
+          },
+          "published_at": ""
+        },
+        {
+          "id": "621ca210536dfdea",
+          "title": "6天4变？特朗普“再改口”：不会签署芯片管制法案，但会默许其推进生效",
+          "url": "https://wallstreetcn.com/articles/3789000",
           "source": "今日热榜-华尔街见闻",
           "source_type": "热榜",
           "rank": 10,
-          "extra": "2.6万",
+          "extra": "3.7万",
           "heat": {
-            "value": 26000,
+            "value": 37000,
             "unit": "万",
-            "raw": "2.6万"
+            "raw": "3.7万"
           },
           "published_at": ""
         }
@@ -822,17 +822,17 @@
       "board_subtitle": "热门",
       "items": [
         {
-          "id": "57e7f9298b608626",
-          "title": "公募2027年A股策略转向",
-          "url": "https://m.21jingji.com/article/20261227/herald/615af493543785c3bf6314c9e4fd4fe5.html",
+          "id": "c65e50181d02efac",
+          "title": "AI时代，验证的能力比答案更重要",
+          "url": "https://m.21jingji.com/article/20261228/herald/4cd88a8c1420b19c4454e19e30684e0e.html",
           "source": "今日热榜-21财经",
           "source_type": "热榜",
           "rank": 1,
-          "extra": "证券",
+          "extra": "全球",
           "heat": {
             "value": 0,
             "unit": "",
-            "raw": "证券"
+            "raw": "全球"
           },
           "published_at": ""
         },
@@ -852,39 +852,39 @@
           "published_at": ""
         },
         {
-          "id": "a279039a39153d11",
-          "title": "A股成交额创新低，地量之后是地价吗？卖方：阶段性底部或已不远",
-          "url": "https://m.21jingji.com/article/20261227/herald/846fb83a1b219121ae950956b6243b98.html",
+          "id": "e3cc1927dda6a80f",
+          "title": "这些新规1月1日起实施",
+          "url": "https://m.21jingji.com/article/20261228/herald/f171897930a177408781154db20791ca.html",
           "source": "今日热榜-21财经",
           "source_type": "热榜",
           "rank": 3,
-          "extra": "证券",
+          "extra": "学习经济",
           "heat": {
             "value": 0,
             "unit": "",
-            "raw": "证券"
+            "raw": "学习经济"
           },
           "published_at": ""
         },
         {
-          "id": "5a589c7cf0b15bf0",
-          "title": "比亚迪7.8亿港元追投地平线！承诺交易后一年内不出售认购股份",
-          "url": "https://m.21jingji.com/article/20261227/herald/62d705c6a6c4e5586bdbed0b732facc9.html",
+          "id": "8441a7d979dd26a8",
+          "title": "独家专访诺奖得主罗伯特·恩格尔：AI泡沫风险拉响警报",
+          "url": "https://m.21jingji.com/article/20261228/herald/18d55198cacb86986f77f7a236e9cbdc.html",
           "source": "今日热榜-21财经",
           "source_type": "热榜",
           "rank": 4,
-          "extra": "公司",
+          "extra": "全球",
           "heat": {
             "value": 0,
             "unit": "",
-            "raw": "公司"
+            "raw": "全球"
           },
           "published_at": ""
         },
         {
-          "id": "ee34be30b340d192",
-          "title": "我们的2026：两个字读懂中国经济",
-          "url": "https://m.21jingji.com/article/20261227/herald/8e20684eb104dc86857c62fccafb1de5.html",
+          "id": "a9dec3f48953a47c",
+          "title": "特朗普称不会签署《2026年出口管制现代化法案》：严重损害美中关系",
+          "url": "https://m.21jingji.com/article/20261228/herald/c92081ff6a2b78bb8fb90a312085fe38.html",
           "source": "今日热榜-21财经",
           "source_type": "热榜",
           "rank": 5,
@@ -897,9 +897,9 @@
           "published_at": ""
         },
         {
-          "id": "c727debdbf073918",
-          "title": "美股存储芯片股暗盘集体上涨，芯片巨头即将涨价",
-          "url": "https://m.21jingji.com/article/20261227/herald/2e8c9f22c7023182cbf9e75e24eddb0d.html",
+          "id": "45d71512e5b1364b",
+          "title": "主动ETF最新持仓：长江电力重回第5，南钢股份获大幅增持",
+          "url": "https://m.21jingji.com/article/20261228/herald/afbb8dd87096998dd0adb7d716533afb.html",
           "source": "今日热榜-21财经",
           "source_type": "热榜",
           "rank": 6,
@@ -912,54 +912,54 @@
           "published_at": ""
         },
         {
-          "id": "8dce89bfc818b5c4",
-          "title": "网传“经营贷倒查十年”不实！但银行审查确有实质性加码",
-          "url": "https://m.21jingji.com/article/20261227/herald/445f47e68c420976bb1046d984239b2b.html",
+          "id": "0744c67e55223304",
+          "title": "中国12月PMI将出炉；美联储12月会议纪要将公布丨一周前瞻",
+          "url": "https://m.21jingji.com/article/20261228/herald/a9bd40496cc045b8deaff9d3034ad19c.html",
           "source": "今日热榜-21财经",
           "source_type": "热榜",
           "rank": 7,
-          "extra": "视频",
+          "extra": "投资",
           "heat": {
             "value": 0,
             "unit": "",
-            "raw": "视频"
+            "raw": "投资"
           },
           "published_at": ""
         },
         {
-          "id": "6140babd800751e9",
-          "title": "梁文锋、杨植麟的家乡如何搞AI？",
-          "url": "https://m.21jingji.com/article/20261227/herald/7ba0afcd965d016f8a3140c3bced382f.html",
+          "id": "0e9e1bf7ff34f161",
+          "title": "晶晨股份目标价涨幅超95%；会稽山、众生药业等股获推荐｜券商评级观察",
+          "url": "https://m.21jingji.com/article/20261228/herald/a9e6e0c7680daf342ce4e8f3f97b1f96.html",
           "source": "今日热榜-21财经",
           "source_type": "热榜",
           "rank": 8,
-          "extra": "粤港澳",
+          "extra": "投资",
           "heat": {
             "value": 0,
             "unit": "",
-            "raw": "粤港澳"
+            "raw": "投资"
           },
           "published_at": ""
         },
         {
-          "id": "78641dd23ae39ba8",
-          "title": "江西省委原常委任珠峰被查",
-          "url": "https://m.21jingji.com/article/20261227/herald/7aeb33dce4c3e2a95396cd0dc3ac814e.html",
+          "id": "75c4d8b39f724ee3",
+          "title": "中国科技企业奔赴“星辰大海”",
+          "url": "https://m.21jingji.com/article/20261228/herald/1829285a5a069be5c12f03b7a523317a.html",
           "source": "今日热榜-21财经",
           "source_type": "热榜",
           "rank": 9,
-          "extra": "宏观",
+          "extra": "全球",
           "heat": {
             "value": 0,
             "unit": "",
-            "raw": "宏观"
+            "raw": "全球"
           },
           "published_at": ""
         },
         {
-          "id": "3c2a7eeed1a1ce68",
-          "title": "5000万增持也救不了！财务造假被查后，ST合力泰股价跌破1元",
-          "url": "https://m.21jingji.com/article/20261227/herald/179dfce3095f22c44104ff6362f6d590.html",
+          "id": "dbc102c04e8bb7ff",
+          "title": "回购、增持、中标，多家A股公司公告",
+          "url": "https://m.21jingji.com/article/20261228/herald/d632ec37677838175fc720d1e7b4d269.html",
           "source": "今日热榜-21财经",
           "source_type": "热榜",
           "rank": 10,
@@ -972,27 +972,42 @@
           "published_at": ""
         },
         {
-          "id": "10aaa1f2918bbae7",
-          "title": "拟不超11亿元上海买房！海思科欲大手笔建设研发中心，押注创新药",
-          "url": "https://m.21jingji.com/article/20261227/herald/35af561e734ab6d7a592469a51301474.html",
+          "id": "14cd278f29c6efda",
+          "title": "主动ETF十大重仓股：长江电力升至第5，中际旭创降至第6",
+          "url": "https://m.21jingji.com/timeline/451afa3b48b8c995bce571455a3da101.html",
           "source": "今日热榜-21财经",
           "source_type": "热榜",
           "rank": 11,
-          "extra": "投资",
+          "extra": "21财经雷达",
           "heat": {
-            "value": 0,
+            "value": 21,
             "unit": "",
-            "raw": "投资"
+            "raw": "21财经雷达"
           },
           "published_at": ""
         },
         {
-          "id": "510e58364e4dc7eb",
-          "title": "多只基金年末待发！公募跨年布局瞄准两大方向",
-          "url": "https://m.21jingji.com/article/20261227/herald/2818029c4865543636aa7132f4ca94d3.html",
+          "id": "0c2eb222761616e0",
+          "title": "金价大幅回落！年初3.2万多元的素圈，现在2.1万多元",
+          "url": "https://m.21jingji.com/article/20261228/herald/3b4d36caea35aa96eb454559bd5fa9a1.html",
           "source": "今日热榜-21财经",
           "source_type": "热榜",
           "rank": 12,
+          "extra": "视频",
+          "heat": {
+            "value": 0,
+            "unit": "",
+            "raw": "视频"
+          },
+          "published_at": ""
+        },
+        {
+          "id": "71f80bcae60bbf7a",
+          "title": "工信部：综合整治无序非理性竞争，做好光伏、锂电池等产能调控丨盘前线索",
+          "url": "https://m.21jingji.com/article/20261228/herald/56735158a123d39b45d83b54f62f4a81.html",
+          "source": "今日热榜-21财经",
+          "source_type": "热榜",
+          "rank": 13,
           "extra": "投资",
           "heat": {
             "value": 0,
@@ -1002,47 +1017,32 @@
           "published_at": ""
         },
         {
-          "id": "01ae0926c6929021",
-          "title": "连续三周加仓！近800亿逆市涌入ETF",
-          "url": "https://m.21jingji.com/article/20261227/herald/62ba6c38c9c299871cd1aa5972dad1a4.html",
-          "source": "今日热榜-21财经",
-          "source_type": "热榜",
-          "rank": 13,
-          "extra": "证券",
-          "heat": {
-            "value": 0,
-            "unit": "",
-            "raw": "证券"
-          },
-          "published_at": ""
-        },
-        {
-          "id": "f648fe32d222c321",
-          "title": "酝酿对古巴开战？美军向佛州调遣大批加油机",
-          "url": "https://m.21jingji.com/article/20261227/herald/8da613089f747110084837acee74dcd3.html",
+          "id": "b129332e9bde59dd",
+          "title": "12月28日人民币对美元中间价调贬13个基点",
+          "url": "https://m.21jingji.com/timeline/72f910481c557d73ac26ff364d4779f1.html",
           "source": "今日热榜-21财经",
           "source_type": "热榜",
           "rank": 14,
-          "extra": "全球",
+          "extra": "21财经雷达",
           "heat": {
-            "value": 0,
+            "value": 21,
             "unit": "",
-            "raw": "全球"
+            "raw": "21财经雷达"
           },
           "published_at": ""
         },
         {
-          "id": "39206d73926895bb",
-          "title": "广汽集团：已实现60Ah以上全固态软包电芯制备，量产仍需验证",
-          "url": "https://m.21jingji.com/article/20261227/herald/8c764c11b422cddcd5e193d2c6e42ed1.html",
+          "id": "c81a18c71f27cbfc",
+          "title": "2026年全球资产大反转，三大意外改写投资逻辑",
+          "url": "https://m.21jingji.com/article/20261228/herald/1d1d8a1ad3f42005f61a8351938c4792.html",
           "source": "今日热榜-21财经",
           "source_type": "热榜",
           "rank": 15,
-          "extra": "公司",
+          "extra": "宏观",
           "heat": {
             "value": 0,
             "unit": "",
-            "raw": "公司"
+            "raw": "宏观"
           },
           "published_at": ""
         }
@@ -1053,9 +1053,9 @@
       "board_subtitle": "最新资讯",
       "items": [
         {
-          "id": "aaaf6cb513fff5df",
-          "title": "更多央行或加入购金行列，但每家买得更少，也更看重价格",
-          "url": "https://wallstreetcn.com/articles/3788997",
+          "id": "0857b7c1dc421604",
+          "title": "当年认为特斯拉最终破产，如今被cybercab征服",
+          "url": "https://wallstreetcn.com/charts/41960457",
           "source": "今日热榜-华尔街见闻",
           "source_type": "热榜",
           "rank": 1,
@@ -1068,9 +1068,9 @@
           "published_at": ""
         },
         {
-          "id": "ea0c845f6e8b0b03",
-          "title": "PE大佬：年轻人不能怕失败",
-          "url": "https://wallstreetcn.com/charts/41960455",
+          "id": "a872333f79b816f7",
+          "title": "给马斯克干活，刚来两个月的实习生都能直接给他讲PPT",
+          "url": "https://wallstreetcn.com/charts/41960456",
           "source": "今日热榜-华尔街见闻",
           "source_type": "热榜",
           "rank": 2,
@@ -1083,47 +1083,47 @@
           "published_at": ""
         },
         {
-          "id": "7d68d23a952367e3",
-          "title": "天融信详解银企直联安全风险：银行系统没被攻破，企业账户里的钱却可能被转走？",
-          "url": "https://wallstreetcn.com/articles/3788996",
+          "id": "617ad80a3b9712d4",
+          "title": "长端利率快速下行，2024年末再现？",
+          "url": "https://wallstreetcn.com/articles/3789004",
           "source": "今日热榜-华尔街见闻",
           "source_type": "热榜",
           "rank": 3,
-          "extra": "天融信",
+          "extra": "华泰证券张继强等",
           "heat": {
             "value": 0,
             "unit": "",
-            "raw": "天融信"
+            "raw": "华泰证券张继强等"
           },
           "published_at": ""
         },
         {
-          "id": "66ee164e7c2e3f02",
-          "title": "最乐观的人从不谈春季躁动",
-          "url": "https://wallstreetcn.com/articles/3788995",
+          "id": "70e43771692ff611",
+          "title": "年终礼遇，送礼首选丨迎接2027，为新的一年留一个见闻历的位置！",
+          "url": "https://wallstreetcn.com/articles/3782813",
           "source": "今日热榜-华尔街见闻",
           "source_type": "热榜",
           "rank": 4,
-          "extra": "国金证券牟一凌、吴晓明、吴慧敏",
+          "extra": "华尔街见闻",
           "heat": {
             "value": 0,
             "unit": "",
-            "raw": "国金证券牟一凌、吴晓明、吴慧敏"
+            "raw": "华尔街见闻"
           },
           "published_at": ""
         },
         {
-          "id": "3c9c53d5f54f4456",
-          "title": "全球流动性困局的最后一公里：2027Q2能否迎来反转？",
-          "url": "https://wallstreetcn.com/member/articles/3788835",
+          "id": "30e923908b3a8b73",
+          "title": "华尔街为何没出DeepSeek？",
+          "url": "https://wallstreetcn.com/articles/3789001",
           "source": "今日热榜-华尔街见闻",
           "source_type": "热榜",
           "rank": 5,
-          "extra": "",
+          "extra": "elsewhere别处发生",
           "heat": {
             "value": 0,
             "unit": "",
-            "raw": ""
+            "raw": "elsewhere别处发生"
           },
           "published_at": ""
         },
@@ -1143,12 +1143,27 @@
           "published_at": ""
         },
         {
-          "id": "ee33baab9fbfd612",
-          "title": "AI答对了也不一定老实，OpenAI开始花钱请外援查“作弊”",
-          "url": "https://wallstreetcn.com/articles/3788992",
+          "id": "f43ef2dfdf484588",
+          "title": "罕见一致！ 2027 年“弱势震荡”的一致预期可能错在哪里？",
+          "url": "https://wallstreetcn.com/articles/3789002",
           "source": "今日热榜-华尔街见闻",
           "source_type": "热榜",
           "rank": 7,
+          "extra": "开源证券",
+          "heat": {
+            "value": 0,
+            "unit": "",
+            "raw": "开源证券"
+          },
+          "published_at": ""
+        },
+        {
+          "id": "621ca210536dfdea",
+          "title": "6天4变？特朗普“再改口”：不会签署芯片管制法案，但会默许其推进生效",
+          "url": "https://wallstreetcn.com/articles/3789000",
+          "source": "今日热榜-华尔街见闻",
+          "source_type": "热榜",
+          "rank": 8,
           "extra": "",
           "heat": {
             "value": 0,
@@ -1158,24 +1173,9 @@
           "published_at": ""
         },
         {
-          "id": "4b7a164b847bd548",
-          "title": "A股跨年行情缺席的那些年，发生了什么？",
-          "url": "https://wallstreetcn.com/articles/3788993",
-          "source": "今日热榜-华尔街见闻",
-          "source_type": "热榜",
-          "rank": 8,
-          "extra": "国信证券吴信坤、杨锦",
-          "heat": {
-            "value": 0,
-            "unit": "",
-            "raw": "国信证券吴信坤、杨锦"
-          },
-          "published_at": ""
-        },
-        {
-          "id": "aa1566995ec63261",
-          "title": "下周重磅日程：美联储纪要、中国PMI、特朗普签署芯片法案的最后期限",
-          "url": "https://wallstreetcn.com/charts/41960454",
+          "id": "94a01589d57fdfc5",
+          "title": "12月28日会员早报：网络安全话题引爆周末 特朗普不签署但芯片法案即将生效",
+          "url": "https://wallstreetcn.com/member/articles/3789003",
           "source": "今日热榜-华尔街见闻",
           "source_type": "热榜",
           "rank": 9,
@@ -1188,9 +1188,9 @@
           "published_at": ""
         },
         {
-          "id": "64b76e4989737895",
-          "title": "2027年全球市场最密集的考验，就在3月中旬至4月底",
-          "url": "https://wallstreetcn.com/articles/3788991",
+          "id": "6e22acdb0fd2d049",
+          "title": "川崎重工掌门人给人形机器人热潮降温：工厂量产未必需要“人形”",
+          "url": "https://wallstreetcn.com/articles/3788999",
           "source": "今日热榜-华尔街见闻",
           "source_type": "热榜",
           "rank": 10,
@@ -1203,24 +1203,24 @@
           "published_at": ""
         },
         {
-          "id": "0c81e0abd27abbcb",
-          "title": "消费新思考之即时零售：量贩零食的战争，2027年才刚刚开始？",
-          "url": "https://wallstreetcn.com/member/articles/3783928",
+          "id": "8a68ebc25b21ae47",
+          "title": "《环球时报》评Anthropic正变成“人类公敌”：贪婪双标暴露自私，“焚书取材”损害文明",
+          "url": "https://wallstreetcn.com/articles/3788998",
           "source": "今日热榜-华尔街见闻",
           "source_type": "热榜",
           "rank": 11,
-          "extra": "",
+          "extra": "环球时报",
           "heat": {
             "value": 0,
             "unit": "",
-            "raw": ""
+            "raw": "环球时报"
           },
           "published_at": ""
         },
         {
-          "id": "5c11bbc143d31950",
-          "title": "PIMCO年末重磅报告：万亿美元AI融资盛宴背后，谁在赚钱、谁在买单？",
-          "url": "https://wallstreetcn.com/articles/3788990",
+          "id": "0fa5ed366a2bf1dd",
+          "title": "华尔街见闻早餐FM-Radio | 2026年12月28日",
+          "url": "https://wallstreetcn.com/articles/3788963",
           "source": "今日热榜-华尔街见闻",
           "source_type": "热榜",
           "rank": 12,
@@ -1233,9 +1233,9 @@
           "published_at": ""
         },
         {
-          "id": "c9cc9b569a300956",
-          "title": "当NBA球星说SpaceX值50万亿",
-          "url": "https://wallstreetcn.com/charts/41960453",
+          "id": "01a6cc1bf5c66951",
+          "title": "本周重磅日程：美联储纪要、中国PMI、特朗普签署芯片法案的最后期限",
+          "url": "https://wallstreetcn.com/articles/3788982",
           "source": "今日热榜-华尔街见闻",
           "source_type": "热榜",
           "rank": 13,
@@ -1248,9 +1248,9 @@
           "published_at": ""
         },
         {
-          "id": "6e9492866e0bd196",
-          "title": "明年，OpenAI模型将反超Anthropic？",
-          "url": "https://wallstreetcn.com/charts/41960452",
+          "id": "aaaf6cb513fff5df",
+          "title": "更多央行或加入购金行列，但每家买得更少，也更看重价格",
+          "url": "https://wallstreetcn.com/articles/3788997",
           "source": "今日热榜-华尔街见闻",
           "source_type": "热榜",
           "rank": 14,
@@ -1263,17 +1263,17 @@
           "published_at": ""
         },
         {
-          "id": "5c87f28ccfb645ad",
-          "title": "我国今年99次航天发射创新高，入轨质量全球第二",
-          "url": "https://wallstreetcn.com/articles/3788989",
+          "id": "ea0c845f6e8b0b03",
+          "title": "PE大佬：年轻人不能怕失败",
+          "url": "https://wallstreetcn.com/charts/41960455",
           "source": "今日热榜-华尔街见闻",
           "source_type": "热榜",
           "rank": 15,
-          "extra": "太空那些事儿",
+          "extra": "",
           "heat": {
             "value": 0,
             "unit": "",
-            "raw": "太空那些事儿"
+            "raw": ""
           },
           "published_at": ""
         }
@@ -1470,9 +1470,9 @@
           "published_at": ""
         },
         {
-          "id": "559ad1420fc8a3a8",
-          "title": "股息齐超5%！龙头大涨30%后，下一个是谁？",
-          "url": "https://www.gelonghui.com/p/7855088",
+          "id": "c8e3a00bc198364d",
+          "title": "以色列爆发反政府抗议活动",
+          "url": "https://www.gelonghui.com/p/7854929",
           "source": "今日热榜-格隆汇",
           "source_type": "热榜",
           "rank": 3,
@@ -1485,9 +1485,9 @@
           "published_at": ""
         },
         {
-          "id": "c8e3a00bc198364d",
-          "title": "以色列爆发反政府抗议活动",
-          "url": "https://www.gelonghui.com/p/7854929",
+          "id": "559ad1420fc8a3a8",
+          "title": "股息齐超5%！龙头大涨30%后，下一个是谁？",
+          "url": "https://www.gelonghui.com/p/7855088",
           "source": "今日热榜-格隆汇",
           "source_type": "热榜",
           "rank": 4,
@@ -1545,9 +1545,9 @@
           "published_at": ""
         },
         {
-          "id": "6e36465c34e17202",
-          "title": "就对美两起贸易壁垒调查，商务部回应！",
-          "url": "https://www.gelonghui.com/p/7855080",
+          "id": "6cf5906e31c0131d",
+          "title": "早报（12.28）| 特朗普态度反转，拒签芯片管制法案！普京：愿恢复与欧洲全面关系；商务部将适时公布对美两起贸易壁垒调查结论",
+          "url": "https://www.gelonghui.com/p/7855374",
           "source": "今日热榜-格隆汇",
           "source_type": "热榜",
           "rank": 8,
@@ -1560,9 +1560,9 @@
           "published_at": ""
         },
         {
-          "id": "60d4b1c00066ac10",
-          "title": "2026年度复盘：经验的折旧",
-          "url": "https://www.gelonghui.com/p/7855070",
+          "id": "6e36465c34e17202",
+          "title": "就对美两起贸易壁垒调查，商务部回应！",
+          "url": "https://www.gelonghui.com/p/7855080",
           "source": "今日热榜-格隆汇",
           "source_type": "热榜",
           "rank": 9,
@@ -1575,9 +1575,9 @@
           "published_at": ""
         },
         {
-          "id": "41d95c058cd955dd",
-          "title": "达利欧最新对话：债务供需、全球秩序与AI资本开支，正在汇入同一场压力测试……",
-          "url": "https://www.gelonghui.com/p/7854926",
+          "id": "60d4b1c00066ac10",
+          "title": "2026年度复盘：经验的折旧",
+          "url": "https://www.gelonghui.com/p/7855070",
           "source": "今日热榜-格隆汇",
           "source_type": "热榜",
           "rank": 10,
@@ -1596,77 +1596,32 @@
       "board_subtitle": "热榜",
       "items": [
         {
-          "id": "30290b767ce66010",
-          "title": "【新债申购】金海转债，12月28日申购提醒与分析！",
-          "url": "http://caifuhao.eastmoney.com/news/20261227204631350718850",
+          "id": "ce4ad70c08e367f7",
+          "title": "周末吹爆了，今天怎么走？",
+          "url": "http://caifuhao.eastmoney.com/news/20261228064735906697800",
           "source": "今日热榜-股吧",
           "source_type": "热榜",
           "rank": 1,
-          "extra": "356",
+          "extra": "2.1万",
           "heat": {
-            "value": 356,
-            "unit": "",
-            "raw": "356"
+            "value": 21000,
+            "unit": "万",
+            "raw": "2.1万"
           },
           "published_at": ""
         },
         {
-          "id": "76543e55d9b12f1a",
-          "title": "国家队砸了近万亿，A股为何还是跌？",
-          "url": "http://caifuhao.eastmoney.com/news/20261227084318136465030",
+          "id": "244c4a14323f4bf7",
+          "title": "周末都是利好，周一能涨吗？",
+          "url": "http://caifuhao.eastmoney.com/news/20261228062555606164950",
           "source": "今日热榜-股吧",
           "source_type": "热榜",
           "rank": 2,
-          "extra": "1.2万",
+          "extra": "4906",
           "heat": {
-            "value": 12000,
-            "unit": "万",
-            "raw": "1.2万"
-          },
-          "published_at": ""
-        },
-        {
-          "id": "956804cb231ab26c",
-          "title": "创新药自主定价新规下，百济神州竟然有四款在研产品可以打到100分！！！",
-          "url": "http://caifuhao.eastmoney.com/news/20261227224025342517340",
-          "source": "今日热榜-股吧",
-          "source_type": "热榜",
-          "rank": 3,
-          "extra": "250",
-          "heat": {
-            "value": 250,
+            "value": 4906,
             "unit": "",
-            "raw": "250"
-          },
-          "published_at": ""
-        },
-        {
-          "id": "a0e580954921186a",
-          "title": "周末酝酿。",
-          "url": "http://caifuhao.eastmoney.com/news/20261227213241282267560",
-          "source": "今日热榜-股吧",
-          "source_type": "热榜",
-          "rank": 4,
-          "extra": "7337",
-          "heat": {
-            "value": 7337,
-            "unit": "",
-            "raw": "7337"
-          },
-          "published_at": ""
-        },
-        {
-          "id": "2eba5a92614fad58",
-          "title": "牢记地量后的市场规律",
-          "url": "http://caifuhao.eastmoney.com/news/20261227212200468643550",
-          "source": "今日热榜-股吧",
-          "source_type": "热榜",
-          "rank": 5,
-          "extra": "1600",
-          "heat": {
-            "value": 1600,
-            "unit": "",
-            "raw": "1600"
+            "raw": "4906"
           },
           "published_at": ""
         },
@@ -1676,102 +1631,72 @@
           "url": "http://caifuhao.eastmoney.com/news/20261227171119217358820",
           "source": "今日热榜-股吧",
           "source_type": "热榜",
-          "rank": 6,
-          "extra": "1259",
+          "rank": 3,
+          "extra": "1436",
           "heat": {
-            "value": 1259,
+            "value": 1436,
             "unit": "",
-            "raw": "1259"
+            "raw": "1436"
           },
           "published_at": ""
         },
         {
-          "id": "65130a1c742b6300",
-          "title": "聊聊量子科技能否成为跨年行情主线？（重大改编文字版）",
-          "url": "http://caifuhao.eastmoney.com/news/20261227222746154319560",
+          "id": "5dafdc10759afb78",
+          "title": "12月28日重要财经资讯汇总",
+          "url": "http://caifuhao.eastmoney.com/news/20261228062239088065300",
+          "source": "今日热榜-股吧",
+          "source_type": "热榜",
+          "rank": 4,
+          "extra": "944",
+          "heat": {
+            "value": 944,
+            "unit": "",
+            "raw": "944"
+          },
+          "published_at": ""
+        },
+        {
+          "id": "30290b767ce66010",
+          "title": "【新债申购】金海转债，12月28日申购提醒与分析！",
+          "url": "http://caifuhao.eastmoney.com/news/20261227204631350718850",
+          "source": "今日热榜-股吧",
+          "source_type": "热榜",
+          "rank": 5,
+          "extra": "682",
+          "heat": {
+            "value": 682,
+            "unit": "",
+            "raw": "682"
+          },
+          "published_at": ""
+        },
+        {
+          "id": "76543e55d9b12f1a",
+          "title": "国家队砸了近万亿，A股为何还是跌？",
+          "url": "http://caifuhao.eastmoney.com/news/20261227084318136465030",
+          "source": "今日热榜-股吧",
+          "source_type": "热榜",
+          "rank": 6,
+          "extra": "1.3万",
+          "heat": {
+            "value": 13000,
+            "unit": "万",
+            "raw": "1.3万"
+          },
+          "published_at": ""
+        },
+        {
+          "id": "956804cb231ab26c",
+          "title": "创新药自主定价新规下，百济神州竟然有四款在研产品可以打到100分！！！",
+          "url": "http://caifuhao.eastmoney.com/news/20261227224025342517340",
           "source": "今日热榜-股吧",
           "source_type": "热榜",
           "rank": 7,
-          "extra": "772",
+          "extra": "488",
           "heat": {
-            "value": 772,
+            "value": 488,
             "unit": "",
-            "raw": "772"
-          },
-          "published_at": ""
-        },
-        {
-          "id": "b81d112375055701",
-          "title": "X额宝跌到0.74%，一半收益被费率拿走了",
-          "url": "http://caifuhao.eastmoney.com/news/20261227180159631747000",
-          "source": "今日热榜-股吧",
-          "source_type": "热榜",
-          "rank": 8,
-          "extra": "263",
-          "heat": {
-            "value": 263,
-            "unit": "",
-            "raw": "263"
-          },
-          "published_at": ""
-        },
-        {
-          "id": "d34cd2186cabc145",
-          "title": "当前的股市处在什么阶段（特定阶段的股市可以预判）",
-          "url": "http://caifuhao.eastmoney.com/news/20261227122621889779270",
-          "source": "今日热榜-股吧",
-          "source_type": "热榜",
-          "rank": 9,
-          "extra": "2381",
-          "heat": {
-            "value": 2381,
-            "unit": "",
-            "raw": "2381"
-          },
-          "published_at": ""
-        },
-        {
-          "id": "3196db44e0b6d50f",
-          "title": "第288期【2026.12.25】周总结",
-          "url": "http://caifuhao.eastmoney.com/news/20261227192133695151380",
-          "source": "今日热榜-股吧",
-          "source_type": "热榜",
-          "rank": 10,
-          "extra": "500",
-          "heat": {
-            "value": 500,
-            "unit": "",
-            "raw": "500"
-          },
-          "published_at": ""
-        },
-        {
-          "id": "7343a52ff9f940b1",
-          "title": "今年回撤210万，就剩四天了~（周报377期）",
-          "url": "http://caifuhao.eastmoney.com/news/20261227174112753474750",
-          "source": "今日热榜-股吧",
-          "source_type": "热榜",
-          "rank": 11,
-          "extra": "339",
-          "heat": {
-            "value": 339,
-            "unit": "",
-            "raw": "339"
-          },
-          "published_at": ""
-        },
-        {
-          "id": "539e4a9fe6025772",
-          "title": "百万元神药进医保，CAR-T产业链拆解（附股）",
-          "url": "http://caifuhao.eastmoney.com/news/20261227170955180141720",
-          "source": "今日热榜-股吧",
-          "source_type": "热榜",
-          "rank": 12,
-          "extra": "560",
-          "heat": {
-            "value": 560,
-            "unit": "",
-            "raw": "560"
+            "raw": "488"
           },
           "published_at": ""
         },
@@ -1781,12 +1706,42 @@
           "url": "http://caifuhao.eastmoney.com/news/20261227234125867077190",
           "source": "今日热榜-股吧",
           "source_type": "热榜",
-          "rank": 13,
-          "extra": "139",
+          "rank": 8,
+          "extra": "434",
           "heat": {
-            "value": 139,
+            "value": 434,
             "unit": "",
-            "raw": "139"
+            "raw": "434"
+          },
+          "published_at": ""
+        },
+        {
+          "id": "a0e580954921186a",
+          "title": "周末酝酿。",
+          "url": "http://caifuhao.eastmoney.com/news/20261227213241282267560",
+          "source": "今日热榜-股吧",
+          "source_type": "热榜",
+          "rank": 9,
+          "extra": "8596",
+          "heat": {
+            "value": 8596,
+            "unit": "",
+            "raw": "8596"
+          },
+          "published_at": ""
+        },
+        {
+          "id": "2eba5a92614fad58",
+          "title": "牢记地量后的市场规律",
+          "url": "http://caifuhao.eastmoney.com/news/20261227212200468643550",
+          "source": "今日热榜-股吧",
+          "source_type": "热榜",
+          "rank": 10,
+          "extra": "2300",
+          "heat": {
+            "value": 2300,
+            "unit": "",
+            "raw": "2300"
           },
           "published_at": ""
         },
@@ -1796,27 +1751,72 @@
           "url": "http://caifuhao.eastmoney.com/news/20261227234214792852760",
           "source": "今日热榜-股吧",
           "source_type": "热榜",
-          "rank": 14,
-          "extra": "54",
+          "rank": 11,
+          "extra": "115",
           "heat": {
-            "value": 54,
+            "value": 115,
             "unit": "",
-            "raw": "54"
+            "raw": "115"
           },
           "published_at": ""
         },
         {
-          "id": "43969114945e7419",
-          "title": "大睡理论没错，但多数人没资格睡下去",
-          "url": "http://caifuhao.eastmoney.com/news/20261227194855823913360",
+          "id": "85b26e6449b3ae38",
+          "title": "不装了——10日狂抛4000亿，周五A股下跌的原因找到了",
+          "url": "http://caifuhao.eastmoney.com/news/20261227185113777726710",
+          "source": "今日热榜-股吧",
+          "source_type": "热榜",
+          "rank": 12,
+          "extra": "1.1万",
+          "heat": {
+            "value": 11000,
+            "unit": "万",
+            "raw": "1.1万"
+          },
+          "published_at": ""
+        },
+        {
+          "id": "66693f5833099e21",
+          "title": "巴菲特13亿美元投资可口可乐，年收8.5亿分红，给我们带来什么启示？",
+          "url": "http://caifuhao.eastmoney.com/news/20261228055119540886900",
+          "source": "今日热榜-股吧",
+          "source_type": "热榜",
+          "rank": 13,
+          "extra": "5484",
+          "heat": {
+            "value": 5484,
+            "unit": "",
+            "raw": "5484"
+          },
+          "published_at": ""
+        },
+        {
+          "id": "d34cd2186cabc145",
+          "title": "当前的股市处在什么阶段（特定阶段的股市可以预判）",
+          "url": "http://caifuhao.eastmoney.com/news/20261227122621889779270",
+          "source": "今日热榜-股吧",
+          "source_type": "热榜",
+          "rank": 14,
+          "extra": "2838",
+          "heat": {
+            "value": 2838,
+            "unit": "",
+            "raw": "2838"
+          },
+          "published_at": ""
+        },
+        {
+          "id": "68656ce1b385a348",
+          "title": "比亚迪再出手！地平线缺钱了？最贵的不是3.9亿",
+          "url": "http://caifuhao.eastmoney.com/news/20261228052013117524760",
           "source": "今日热榜-股吧",
           "source_type": "热榜",
           "rank": 15,
-          "extra": "58",
+          "extra": "6422",
           "heat": {
-            "value": 58,
+            "value": 6422,
             "unit": "",
-            "raw": "58"
+            "raw": "6422"
           },
           "published_at": ""
         }
@@ -1833,11 +1833,11 @@
           "source": "今日热榜-集思录",
           "source_type": "热榜",
           "rank": 1,
-          "extra": "1138",
+          "extra": "2179",
           "heat": {
-            "value": 1138,
+            "value": 2179,
             "unit": "",
-            "raw": "1138"
+            "raw": "2179"
           },
           "published_at": ""
         },
@@ -1848,26 +1848,26 @@
           "source": "今日热榜-集思录",
           "source_type": "热榜",
           "rank": 2,
-          "extra": "1571",
+          "extra": "2198",
           "heat": {
-            "value": 1571,
+            "value": 2198,
             "unit": "",
-            "raw": "1571"
+            "raw": "2198"
           },
           "published_at": ""
         },
         {
-          "id": "899bb497e1cd3b11",
-          "title": "求解惑：闻泰还有多少现金？",
-          "url": "https://www.jisilu.cn/question/528180",
+          "id": "55b1385ac6d3caa3",
+          "title": "2026年12月28日投资提示：神马股份因虚增利润受到行政处罚",
+          "url": "https://www.jisilu.cn/question/528194",
           "source": "今日热榜-集思录",
           "source_type": "热榜",
           "rank": 3,
-          "extra": "2297",
+          "extra": "2282",
           "heat": {
-            "value": 2297,
+            "value": 2282,
             "unit": "",
-            "raw": "2297"
+            "raw": "2282"
           },
           "published_at": ""
         },
@@ -1878,26 +1878,26 @@
           "source": "今日热榜-集思录",
           "source_type": "热榜",
           "rank": 4,
-          "extra": "1670",
+          "extra": "2304",
           "heat": {
-            "value": 1670,
+            "value": 2304,
             "unit": "",
-            "raw": "1670"
+            "raw": "2304"
           },
           "published_at": ""
         },
         {
-          "id": "55b1385ac6d3caa3",
-          "title": "2026年12月28日投资提示：神马股份因虚增利润受到行政处罚",
-          "url": "https://www.jisilu.cn/question/528194",
+          "id": "847b619b9ffa5f5f",
+          "title": "我已经看到好多鼓吹通22转债的帖子了",
+          "url": "https://www.jisilu.cn/question/528183",
           "source": "今日热榜-集思录",
           "source_type": "热榜",
           "rank": 5,
-          "extra": "1050",
+          "extra": "948",
           "heat": {
-            "value": 1050,
+            "value": 948,
             "unit": "",
-            "raw": "1050"
+            "raw": "948"
           },
           "published_at": ""
         },
@@ -1908,26 +1908,26 @@
           "source": "今日热榜-集思录",
           "source_type": "热榜",
           "rank": 6,
-          "extra": "1060",
+          "extra": "1171",
           "heat": {
-            "value": 1060,
+            "value": 1171,
             "unit": "",
-            "raw": "1060"
+            "raw": "1171"
           },
           "published_at": ""
         },
         {
-          "id": "847b619b9ffa5f5f",
-          "title": "我已经看到好多鼓吹通22转债的帖子了",
-          "url": "https://www.jisilu.cn/question/528183",
+          "id": "a79d687cec57096b",
+          "title": "豪迈科技的感想",
+          "url": "https://www.jisilu.cn/question/528196",
           "source": "今日热榜-集思录",
           "source_type": "热榜",
           "rank": 7,
-          "extra": "744",
+          "extra": "219",
           "heat": {
-            "value": 744,
+            "value": 219,
             "unit": "",
-            "raw": "744"
+            "raw": "219"
           },
           "published_at": ""
         }
@@ -1953,9 +1953,9 @@
           "published_at": ""
         },
         {
-          "id": "cf636a69471f6141",
-          "title": "直播丨未来20·2026 A股上市公司成长力年会",
-          "url": "https://www.yicai.com/live/103494849.html",
+          "id": "11d909d9a2948b81",
+          "title": "首席策略荟 | 驭势2027：周期寻机 跨年布局",
+          "url": "https://www.yicai.com/live/103462454.html",
           "source": "今日热榜-第一财经",
           "source_type": "热榜",
           "rank": 2,
@@ -1968,9 +1968,9 @@
           "published_at": ""
         },
         {
-          "id": "11d909d9a2948b81",
-          "title": "首席策略荟 | 驭势2027：周期寻机 跨年布局",
-          "url": "https://www.yicai.com/live/103462454.html",
+          "id": "cf636a69471f6141",
+          "title": "直播丨未来20·2026 A股上市公司成长力年会",
+          "url": "https://www.yicai.com/live/103494849.html",
           "source": "今日热榜-第一财经",
           "source_type": "热榜",
           "rank": 3,
@@ -2623,17 +2623,32 @@
       "published_at": ""
     },
     {
-      "id": "b3c15ff95a3d1391",
-      "title": "首个中国金融系统案例！50多家第三方支付遭黑客AI入侵，高盛此前警告“AI网安税”",
-      "url": "https://wallstreetcn.com/articles/3788979",
+      "id": "01a6cc1bf5c66951",
+      "title": "本周重磅日程：美联储纪要、中国PMI、特朗普签署芯片法案的最后期限",
+      "url": "https://wallstreetcn.com/articles/3788982",
       "source": "今日热榜-华尔街见闻",
       "source_type": "热榜",
       "rank": 1,
-      "extra": "20.1万",
+      "extra": "9.8万",
       "heat": {
-        "value": 201000,
+        "value": 98000,
         "unit": "万",
-        "raw": "20.1万"
+        "raw": "9.8万"
+      },
+      "published_at": ""
+    },
+    {
+      "id": "0fa5ed366a2bf1dd",
+      "title": "华尔街见闻早餐FM-Radio | 2026年12月28日",
+      "url": "https://wallstreetcn.com/articles/3788963",
+      "source": "今日热榜-华尔街见闻",
+      "source_type": "热榜",
+      "rank": 2,
+      "extra": "9.0万",
+      "heat": {
+        "value": 90000,
+        "unit": "万",
+        "raw": "9.0万"
       },
       "published_at": ""
     },
@@ -2643,12 +2658,12 @@
       "url": "https://wallstreetcn.com/articles/3788987",
       "source": "今日热榜-华尔街见闻",
       "source_type": "热榜",
-      "rank": 2,
-      "extra": "6.7万",
+      "rank": 3,
+      "extra": "8.4万",
       "heat": {
-        "value": 67000,
+        "value": 84000,
         "unit": "万",
-        "raw": "6.7万"
+        "raw": "8.4万"
       },
       "published_at": ""
     },
@@ -2658,42 +2673,12 @@
       "url": "https://wallstreetcn.com/articles/3788985",
       "source": "今日热榜-华尔街见闻",
       "source_type": "热榜",
-      "rank": 3,
-      "extra": "6.4万",
-      "heat": {
-        "value": 64000,
-        "unit": "万",
-        "raw": "6.4万"
-      },
-      "published_at": ""
-    },
-    {
-      "id": "c100222fa802cdf6",
-      "title": "下周重磅日程：美联储纪要、中国PMI、特朗普签署芯片法案的最后期限",
-      "url": "https://wallstreetcn.com/articles/3788982",
-      "source": "今日热榜-华尔街见闻",
-      "source_type": "热榜",
       "rank": 4,
-      "extra": "6.2万",
+      "extra": "8.0万",
       "heat": {
-        "value": 62000,
+        "value": 80000,
         "unit": "万",
-        "raw": "6.2万"
-      },
-      "published_at": ""
-    },
-    {
-      "id": "f5f1dc495f4fa1d1",
-      "title": "摩根大通算出AI巨头9300亿美元现金流黑洞，填坑竟要靠SpaceX？",
-      "url": "https://wallstreetcn.com/articles/3788988",
-      "source": "今日热榜-华尔街见闻",
-      "source_type": "热榜",
-      "rank": 5,
-      "extra": "4.4万",
-      "heat": {
-        "value": 44000,
-        "unit": "万",
-        "raw": "4.4万"
+        "raw": "8.0万"
       },
       "published_at": ""
     },
@@ -2703,42 +2688,27 @@
       "url": "https://wallstreetcn.com/articles/3788996",
       "source": "今日热榜-华尔街见闻",
       "source_type": "热榜",
+      "rank": 5,
+      "extra": "5.7万",
+      "heat": {
+        "value": 57000,
+        "unit": "万",
+        "raw": "5.7万"
+      },
+      "published_at": ""
+    },
+    {
+      "id": "f5f1dc495f4fa1d1",
+      "title": "摩根大通算出AI巨头9300亿美元现金流黑洞，填坑竟要靠SpaceX？",
+      "url": "https://wallstreetcn.com/articles/3788988",
+      "source": "今日热榜-华尔街见闻",
+      "source_type": "热榜",
       "rank": 6,
-      "extra": "4.0万",
+      "extra": "5.4万",
       "heat": {
-        "value": 40000,
+        "value": 54000,
         "unit": "万",
-        "raw": "4.0万"
-      },
-      "published_at": ""
-    },
-    {
-      "id": "5f3056424aae0c5b",
-      "title": "2027年，当美国新数据中心受阻，谁将受益？",
-      "url": "https://wallstreetcn.com/articles/3788980",
-      "source": "今日热榜-华尔街见闻",
-      "source_type": "热榜",
-      "rank": 7,
-      "extra": "3.6万",
-      "heat": {
-        "value": 36000,
-        "unit": "万",
-        "raw": "3.6万"
-      },
-      "published_at": ""
-    },
-    {
-      "id": "64b76e4989737895",
-      "title": "2027年全球市场最密集的考验，就在3月中旬至4月底",
-      "url": "https://wallstreetcn.com/articles/3788991",
-      "source": "今日热榜-华尔街见闻",
-      "source_type": "热榜",
-      "rank": 8,
-      "extra": "3.2万",
-      "heat": {
-        "value": 32000,
-        "unit": "万",
-        "raw": "3.2万"
+        "raw": "5.4万"
       },
       "published_at": ""
     },
@@ -2748,27 +2718,57 @@
       "url": "https://wallstreetcn.com/articles/3788995",
       "source": "今日热榜-华尔街见闻",
       "source_type": "热榜",
-      "rank": 9,
-      "extra": "3.2万",
+      "rank": 7,
+      "extra": "4.6万",
       "heat": {
-        "value": 32000,
+        "value": 46000,
         "unit": "万",
-        "raw": "3.2万"
+        "raw": "4.6万"
       },
       "published_at": ""
     },
     {
-      "id": "4b7a164b847bd548",
-      "title": "A股跨年行情缺席的那些年，发生了什么？",
-      "url": "https://wallstreetcn.com/articles/3788993",
+      "id": "5f3056424aae0c5b",
+      "title": "2027年，当美国新数据中心受阻，谁将受益？",
+      "url": "https://wallstreetcn.com/articles/3788980",
+      "source": "今日热榜-华尔街见闻",
+      "source_type": "热榜",
+      "rank": 8,
+      "extra": "4.2万",
+      "heat": {
+        "value": 42000,
+        "unit": "万",
+        "raw": "4.2万"
+      },
+      "published_at": ""
+    },
+    {
+      "id": "64b76e4989737895",
+      "title": "2027年全球市场最密集的考验，就在3月中旬至4月底",
+      "url": "https://wallstreetcn.com/articles/3788991",
+      "source": "今日热榜-华尔街见闻",
+      "source_type": "热榜",
+      "rank": 9,
+      "extra": "4.2万",
+      "heat": {
+        "value": 42000,
+        "unit": "万",
+        "raw": "4.2万"
+      },
+      "published_at": ""
+    },
+    {
+      "id": "621ca210536dfdea",
+      "title": "6天4变？特朗普“再改口”：不会签署芯片管制法案，但会默许其推进生效",
+      "url": "https://wallstreetcn.com/articles/3789000",
       "source": "今日热榜-华尔街见闻",
       "source_type": "热榜",
       "rank": 10,
-      "extra": "2.6万",
+      "extra": "3.7万",
       "heat": {
-        "value": 26000,
+        "value": 37000,
         "unit": "万",
-        "raw": "2.6万"
+        "raw": "3.7万"
       },
       "published_at": ""
     },
@@ -2923,17 +2923,17 @@
       "published_at": ""
     },
     {
-      "id": "57e7f9298b608626",
-      "title": "公募2027年A股策略转向",
-      "url": "https://m.21jingji.com/article/20261227/herald/615af493543785c3bf6314c9e4fd4fe5.html",
+      "id": "c65e50181d02efac",
+      "title": "AI时代，验证的能力比答案更重要",
+      "url": "https://m.21jingji.com/article/20261228/herald/4cd88a8c1420b19c4454e19e30684e0e.html",
       "source": "今日热榜-21财经",
       "source_type": "热榜",
       "rank": 1,
-      "extra": "证券",
+      "extra": "全球",
       "heat": {
         "value": 0,
         "unit": "",
-        "raw": "证券"
+        "raw": "全球"
       },
       "published_at": ""
     },
@@ -2953,39 +2953,39 @@
       "published_at": ""
     },
     {
-      "id": "a279039a39153d11",
-      "title": "A股成交额创新低，地量之后是地价吗？卖方：阶段性底部或已不远",
-      "url": "https://m.21jingji.com/article/20261227/herald/846fb83a1b219121ae950956b6243b98.html",
+      "id": "e3cc1927dda6a80f",
+      "title": "这些新规1月1日起实施",
+      "url": "https://m.21jingji.com/article/20261228/herald/f171897930a177408781154db20791ca.html",
       "source": "今日热榜-21财经",
       "source_type": "热榜",
       "rank": 3,
-      "extra": "证券",
+      "extra": "学习经济",
       "heat": {
         "value": 0,
         "unit": "",
-        "raw": "证券"
+        "raw": "学习经济"
       },
       "published_at": ""
     },
     {
-      "id": "5a589c7cf0b15bf0",
-      "title": "比亚迪7.8亿港元追投地平线！承诺交易后一年内不出售认购股份",
-      "url": "https://m.21jingji.com/article/20261227/herald/62d705c6a6c4e5586bdbed0b732facc9.html",
+      "id": "8441a7d979dd26a8",
+      "title": "独家专访诺奖得主罗伯特·恩格尔：AI泡沫风险拉响警报",
+      "url": "https://m.21jingji.com/article/20261228/herald/18d55198cacb86986f77f7a236e9cbdc.html",
       "source": "今日热榜-21财经",
       "source_type": "热榜",
       "rank": 4,
-      "extra": "公司",
+      "extra": "全球",
       "heat": {
         "value": 0,
         "unit": "",
-        "raw": "公司"
+        "raw": "全球"
       },
       "published_at": ""
     },
     {
-      "id": "ee34be30b340d192",
-      "title": "我们的2026：两个字读懂中国经济",
-      "url": "https://m.21jingji.com/article/20261227/herald/8e20684eb104dc86857c62fccafb1de5.html",
+      "id": "a9dec3f48953a47c",
+      "title": "特朗普称不会签署《2026年出口管制现代化法案》：严重损害美中关系",
+      "url": "https://m.21jingji.com/article/20261228/herald/c92081ff6a2b78bb8fb90a312085fe38.html",
       "source": "今日热榜-21财经",
       "source_type": "热榜",
       "rank": 5,
@@ -2998,9 +2998,9 @@
       "published_at": ""
     },
     {
-      "id": "c727debdbf073918",
-      "title": "美股存储芯片股暗盘集体上涨，芯片巨头即将涨价",
-      "url": "https://m.21jingji.com/article/20261227/herald/2e8c9f22c7023182cbf9e75e24eddb0d.html",
+      "id": "45d71512e5b1364b",
+      "title": "主动ETF最新持仓：长江电力重回第5，南钢股份获大幅增持",
+      "url": "https://m.21jingji.com/article/20261228/herald/afbb8dd87096998dd0adb7d716533afb.html",
       "source": "今日热榜-21财经",
       "source_type": "热榜",
       "rank": 6,
@@ -3013,54 +3013,54 @@
       "published_at": ""
     },
     {
-      "id": "8dce89bfc818b5c4",
-      "title": "网传“经营贷倒查十年”不实！但银行审查确有实质性加码",
-      "url": "https://m.21jingji.com/article/20261227/herald/445f47e68c420976bb1046d984239b2b.html",
+      "id": "0744c67e55223304",
+      "title": "中国12月PMI将出炉；美联储12月会议纪要将公布丨一周前瞻",
+      "url": "https://m.21jingji.com/article/20261228/herald/a9bd40496cc045b8deaff9d3034ad19c.html",
       "source": "今日热榜-21财经",
       "source_type": "热榜",
       "rank": 7,
-      "extra": "视频",
+      "extra": "投资",
       "heat": {
         "value": 0,
         "unit": "",
-        "raw": "视频"
+        "raw": "投资"
       },
       "published_at": ""
     },
     {
-      "id": "6140babd800751e9",
-      "title": "梁文锋、杨植麟的家乡如何搞AI？",
-      "url": "https://m.21jingji.com/article/20261227/herald/7ba0afcd965d016f8a3140c3bced382f.html",
+      "id": "0e9e1bf7ff34f161",
+      "title": "晶晨股份目标价涨幅超95%；会稽山、众生药业等股获推荐｜券商评级观察",
+      "url": "https://m.21jingji.com/article/20261228/herald/a9e6e0c7680daf342ce4e8f3f97b1f96.html",
       "source": "今日热榜-21财经",
       "source_type": "热榜",
       "rank": 8,
-      "extra": "粤港澳",
+      "extra": "投资",
       "heat": {
         "value": 0,
         "unit": "",
-        "raw": "粤港澳"
+        "raw": "投资"
       },
       "published_at": ""
     },
     {
-      "id": "78641dd23ae39ba8",
-      "title": "江西省委原常委任珠峰被查",
-      "url": "https://m.21jingji.com/article/20261227/herald/7aeb33dce4c3e2a95396cd0dc3ac814e.html",
+      "id": "75c4d8b39f724ee3",
+      "title": "中国科技企业奔赴“星辰大海”",
+      "url": "https://m.21jingji.com/article/20261228/herald/1829285a5a069be5c12f03b7a523317a.html",
       "source": "今日热榜-21财经",
       "source_type": "热榜",
       "rank": 9,
-      "extra": "宏观",
+      "extra": "全球",
       "heat": {
         "value": 0,
         "unit": "",
-        "raw": "宏观"
+        "raw": "全球"
       },
       "published_at": ""
     },
     {
-      "id": "3c2a7eeed1a1ce68",
-      "title": "5000万增持也救不了！财务造假被查后，ST合力泰股价跌破1元",
-      "url": "https://m.21jingji.com/article/20261227/herald/179dfce3095f22c44104ff6362f6d590.html",
+      "id": "dbc102c04e8bb7ff",
+      "title": "回购、增持、中标，多家A股公司公告",
+      "url": "https://m.21jingji.com/article/20261228/herald/d632ec37677838175fc720d1e7b4d269.html",
       "source": "今日热榜-21财经",
       "source_type": "热榜",
       "rank": 10,
@@ -3073,27 +3073,42 @@
       "published_at": ""
     },
     {
-      "id": "10aaa1f2918bbae7",
-      "title": "拟不超11亿元上海买房！海思科欲大手笔建设研发中心，押注创新药",
-      "url": "https://m.21jingji.com/article/20261227/herald/35af561e734ab6d7a592469a51301474.html",
+      "id": "14cd278f29c6efda",
+      "title": "主动ETF十大重仓股：长江电力升至第5，中际旭创降至第6",
+      "url": "https://m.21jingji.com/timeline/451afa3b48b8c995bce571455a3da101.html",
       "source": "今日热榜-21财经",
       "source_type": "热榜",
       "rank": 11,
-      "extra": "投资",
+      "extra": "21财经雷达",
       "heat": {
-        "value": 0,
+        "value": 21,
         "unit": "",
-        "raw": "投资"
+        "raw": "21财经雷达"
       },
       "published_at": ""
     },
     {
-      "id": "510e58364e4dc7eb",
-      "title": "多只基金年末待发！公募跨年布局瞄准两大方向",
-      "url": "https://m.21jingji.com/article/20261227/herald/2818029c4865543636aa7132f4ca94d3.html",
+      "id": "0c2eb222761616e0",
+      "title": "金价大幅回落！年初3.2万多元的素圈，现在2.1万多元",
+      "url": "https://m.21jingji.com/article/20261228/herald/3b4d36caea35aa96eb454559bd5fa9a1.html",
       "source": "今日热榜-21财经",
       "source_type": "热榜",
       "rank": 12,
+      "extra": "视频",
+      "heat": {
+        "value": 0,
+        "unit": "",
+        "raw": "视频"
+      },
+      "published_at": ""
+    },
+    {
+      "id": "71f80bcae60bbf7a",
+      "title": "工信部：综合整治无序非理性竞争，做好光伏、锂电池等产能调控丨盘前线索",
+      "url": "https://m.21jingji.com/article/20261228/herald/56735158a123d39b45d83b54f62f4a81.html",
+      "source": "今日热榜-21财经",
+      "source_type": "热榜",
+      "rank": 13,
       "extra": "投资",
       "heat": {
         "value": 0,
@@ -3103,54 +3118,39 @@
       "published_at": ""
     },
     {
-      "id": "01ae0926c6929021",
-      "title": "连续三周加仓！近800亿逆市涌入ETF",
-      "url": "https://m.21jingji.com/article/20261227/herald/62ba6c38c9c299871cd1aa5972dad1a4.html",
-      "source": "今日热榜-21财经",
-      "source_type": "热榜",
-      "rank": 13,
-      "extra": "证券",
-      "heat": {
-        "value": 0,
-        "unit": "",
-        "raw": "证券"
-      },
-      "published_at": ""
-    },
-    {
-      "id": "f648fe32d222c321",
-      "title": "酝酿对古巴开战？美军向佛州调遣大批加油机",
-      "url": "https://m.21jingji.com/article/20261227/herald/8da613089f747110084837acee74dcd3.html",
+      "id": "b129332e9bde59dd",
+      "title": "12月28日人民币对美元中间价调贬13个基点",
+      "url": "https://m.21jingji.com/timeline/72f910481c557d73ac26ff364d4779f1.html",
       "source": "今日热榜-21财经",
       "source_type": "热榜",
       "rank": 14,
-      "extra": "全球",
+      "extra": "21财经雷达",
       "heat": {
-        "value": 0,
+        "value": 21,
         "unit": "",
-        "raw": "全球"
+        "raw": "21财经雷达"
       },
       "published_at": ""
     },
     {
-      "id": "39206d73926895bb",
-      "title": "广汽集团：已实现60Ah以上全固态软包电芯制备，量产仍需验证",
-      "url": "https://m.21jingji.com/article/20261227/herald/8c764c11b422cddcd5e193d2c6e42ed1.html",
+      "id": "c81a18c71f27cbfc",
+      "title": "2026年全球资产大反转，三大意外改写投资逻辑",
+      "url": "https://m.21jingji.com/article/20261228/herald/1d1d8a1ad3f42005f61a8351938c4792.html",
       "source": "今日热榜-21财经",
       "source_type": "热榜",
       "rank": 15,
-      "extra": "公司",
+      "extra": "宏观",
       "heat": {
         "value": 0,
         "unit": "",
-        "raw": "公司"
+        "raw": "宏观"
       },
       "published_at": ""
     },
     {
-      "id": "aaaf6cb513fff5df",
-      "title": "更多央行或加入购金行列，但每家买得更少，也更看重价格",
-      "url": "https://wallstreetcn.com/articles/3788997",
+      "id": "0857b7c1dc421604",
+      "title": "当年认为特斯拉最终破产，如今被cybercab征服",
+      "url": "https://wallstreetcn.com/charts/41960457",
       "source": "今日热榜-华尔街见闻",
       "source_type": "热榜",
       "rank": 1,
@@ -3163,9 +3163,9 @@
       "published_at": ""
     },
     {
-      "id": "ea0c845f6e8b0b03",
-      "title": "PE大佬：年轻人不能怕失败",
-      "url": "https://wallstreetcn.com/charts/41960455",
+      "id": "a872333f79b816f7",
+      "title": "给马斯克干活，刚来两个月的实习生都能直接给他讲PPT",
+      "url": "https://wallstreetcn.com/charts/41960456",
       "source": "今日热榜-华尔街见闻",
       "source_type": "热榜",
       "rank": 2,
@@ -3178,17 +3178,47 @@
       "published_at": ""
     },
     {
-      "id": "3c9c53d5f54f4456",
-      "title": "全球流动性困局的最后一公里：2027Q2能否迎来反转？",
-      "url": "https://wallstreetcn.com/member/articles/3788835",
+      "id": "617ad80a3b9712d4",
+      "title": "长端利率快速下行，2024年末再现？",
+      "url": "https://wallstreetcn.com/articles/3789004",
       "source": "今日热榜-华尔街见闻",
       "source_type": "热榜",
-      "rank": 5,
-      "extra": "",
+      "rank": 3,
+      "extra": "华泰证券张继强等",
       "heat": {
         "value": 0,
         "unit": "",
-        "raw": ""
+        "raw": "华泰证券张继强等"
+      },
+      "published_at": ""
+    },
+    {
+      "id": "70e43771692ff611",
+      "title": "年终礼遇，送礼首选丨迎接2027，为新的一年留一个见闻历的位置！",
+      "url": "https://wallstreetcn.com/articles/3782813",
+      "source": "今日热榜-华尔街见闻",
+      "source_type": "热榜",
+      "rank": 4,
+      "extra": "华尔街见闻",
+      "heat": {
+        "value": 0,
+        "unit": "",
+        "raw": "华尔街见闻"
+      },
+      "published_at": ""
+    },
+    {
+      "id": "30e923908b3a8b73",
+      "title": "华尔街为何没出DeepSeek？",
+      "url": "https://wallstreetcn.com/articles/3789001",
+      "source": "今日热榜-华尔街见闻",
+      "source_type": "热榜",
+      "rank": 5,
+      "extra": "elsewhere别处发生",
+      "heat": {
+        "value": 0,
+        "unit": "",
+        "raw": "elsewhere别处发生"
       },
       "published_at": ""
     },
@@ -3208,12 +3238,27 @@
       "published_at": ""
     },
     {
-      "id": "ee33baab9fbfd612",
-      "title": "AI答对了也不一定老实，OpenAI开始花钱请外援查“作弊”",
-      "url": "https://wallstreetcn.com/articles/3788992",
+      "id": "f43ef2dfdf484588",
+      "title": "罕见一致！ 2027 年“弱势震荡”的一致预期可能错在哪里？",
+      "url": "https://wallstreetcn.com/articles/3789002",
       "source": "今日热榜-华尔街见闻",
       "source_type": "热榜",
       "rank": 7,
+      "extra": "开源证券",
+      "heat": {
+        "value": 0,
+        "unit": "",
+        "raw": "开源证券"
+      },
+      "published_at": ""
+    },
+    {
+      "id": "94a01589d57fdfc5",
+      "title": "12月28日会员早报：网络安全话题引爆周末 特朗普不签署但芯片法案即将生效",
+      "url": "https://wallstreetcn.com/member/articles/3789003",
+      "source": "今日热榜-华尔街见闻",
+      "source_type": "热榜",
+      "rank": 9,
       "extra": "",
       "heat": {
         "value": 0,
@@ -3223,54 +3268,39 @@
       "published_at": ""
     },
     {
-      "id": "0c81e0abd27abbcb",
-      "title": "消费新思考之即时零售：量贩零食的战争，2027年才刚刚开始？",
-      "url": "https://wallstreetcn.com/member/articles/3783928",
+      "id": "6e22acdb0fd2d049",
+      "title": "川崎重工掌门人给人形机器人热潮降温：工厂量产未必需要“人形”",
+      "url": "https://wallstreetcn.com/articles/3788999",
+      "source": "今日热榜-华尔街见闻",
+      "source_type": "热榜",
+      "rank": 10,
+      "extra": "",
+      "heat": {
+        "value": 0,
+        "unit": "",
+        "raw": ""
+      },
+      "published_at": ""
+    },
+    {
+      "id": "8a68ebc25b21ae47",
+      "title": "《环球时报》评Anthropic正变成“人类公敌”：贪婪双标暴露自私，“焚书取材”损害文明",
+      "url": "https://wallstreetcn.com/articles/3788998",
       "source": "今日热榜-华尔街见闻",
       "source_type": "热榜",
       "rank": 11,
-      "extra": "",
+      "extra": "环球时报",
       "heat": {
         "value": 0,
         "unit": "",
-        "raw": ""
+        "raw": "环球时报"
       },
       "published_at": ""
     },
     {
-      "id": "5c11bbc143d31950",
-      "title": "PIMCO年末重磅报告：万亿美元AI融资盛宴背后，谁在赚钱、谁在买单？",
-      "url": "https://wallstreetcn.com/articles/3788990",
-      "source": "今日热榜-华尔街见闻",
-      "source_type": "热榜",
-      "rank": 12,
-      "extra": "",
-      "heat": {
-        "value": 0,
-        "unit": "",
-        "raw": ""
-      },
-      "published_at": ""
-    },
-    {
-      "id": "c9cc9b569a300956",
-      "title": "当NBA球星说SpaceX值50万亿",
-      "url": "https://wallstreetcn.com/charts/41960453",
-      "source": "今日热榜-华尔街见闻",
-      "source_type": "热榜",
-      "rank": 13,
-      "extra": "",
-      "heat": {
-        "value": 0,
-        "unit": "",
-        "raw": ""
-      },
-      "published_at": ""
-    },
-    {
-      "id": "6e9492866e0bd196",
-      "title": "明年，OpenAI模型将反超Anthropic？",
-      "url": "https://wallstreetcn.com/charts/41960452",
+      "id": "aaaf6cb513fff5df",
+      "title": "更多央行或加入购金行列，但每家买得更少，也更看重价格",
+      "url": "https://wallstreetcn.com/articles/3788997",
       "source": "今日热榜-华尔街见闻",
       "source_type": "热榜",
       "rank": 14,
@@ -3283,17 +3313,17 @@
       "published_at": ""
     },
     {
-      "id": "5c87f28ccfb645ad",
-      "title": "我国今年99次航天发射创新高，入轨质量全球第二",
-      "url": "https://wallstreetcn.com/articles/3788989",
+      "id": "ea0c845f6e8b0b03",
+      "title": "PE大佬：年轻人不能怕失败",
+      "url": "https://wallstreetcn.com/charts/41960455",
       "source": "今日热榜-华尔街见闻",
       "source_type": "热榜",
       "rank": 15,
-      "extra": "太空那些事儿",
+      "extra": "",
       "heat": {
         "value": 0,
         "unit": "",
-        "raw": "太空那些事儿"
+        "raw": ""
       },
       "published_at": ""
     },
@@ -3478,9 +3508,9 @@
       "published_at": ""
     },
     {
-      "id": "559ad1420fc8a3a8",
-      "title": "股息齐超5%！龙头大涨30%后，下一个是谁？",
-      "url": "https://www.gelonghui.com/p/7855088",
+      "id": "c8e3a00bc198364d",
+      "title": "以色列爆发反政府抗议活动",
+      "url": "https://www.gelonghui.com/p/7854929",
       "source": "今日热榜-格隆汇",
       "source_type": "热榜",
       "rank": 3,
@@ -3493,9 +3523,9 @@
       "published_at": ""
     },
     {
-      "id": "c8e3a00bc198364d",
-      "title": "以色列爆发反政府抗议活动",
-      "url": "https://www.gelonghui.com/p/7854929",
+      "id": "559ad1420fc8a3a8",
+      "title": "股息齐超5%！龙头大涨30%后，下一个是谁？",
+      "url": "https://www.gelonghui.com/p/7855088",
       "source": "今日热榜-格隆汇",
       "source_type": "热榜",
       "rank": 4,
@@ -3553,12 +3583,27 @@
       "published_at": ""
     },
     {
+      "id": "6cf5906e31c0131d",
+      "title": "早报（12.28）| 特朗普态度反转，拒签芯片管制法案！普京：愿恢复与欧洲全面关系；商务部将适时公布对美两起贸易壁垒调查结论",
+      "url": "https://www.gelonghui.com/p/7855374",
+      "source": "今日热榜-格隆汇",
+      "source_type": "热榜",
+      "rank": 8,
+      "extra": "",
+      "heat": {
+        "value": 0,
+        "unit": "",
+        "raw": ""
+      },
+      "published_at": ""
+    },
+    {
       "id": "6e36465c34e17202",
       "title": "就对美两起贸易壁垒调查，商务部回应！",
       "url": "https://www.gelonghui.com/p/7855080",
       "source": "今日热榜-格隆汇",
       "source_type": "热榜",
-      "rank": 8,
+      "rank": 9,
       "extra": "",
       "heat": {
         "value": 0,
@@ -3573,21 +3618,6 @@
       "url": "https://www.gelonghui.com/p/7855070",
       "source": "今日热榜-格隆汇",
       "source_type": "热榜",
-      "rank": 9,
-      "extra": "",
-      "heat": {
-        "value": 0,
-        "unit": "",
-        "raw": ""
-      },
-      "published_at": ""
-    },
-    {
-      "id": "41d95c058cd955dd",
-      "title": "达利欧最新对话：债务供需、全球秩序与AI资本开支，正在汇入同一场压力测试……",
-      "url": "https://www.gelonghui.com/p/7854926",
-      "source": "今日热榜-格隆汇",
-      "source_type": "热榜",
       "rank": 10,
       "extra": "",
       "heat": {
@@ -3598,77 +3628,32 @@
       "published_at": ""
     },
     {
-      "id": "30290b767ce66010",
-      "title": "【新债申购】金海转债，12月28日申购提醒与分析！",
-      "url": "http://caifuhao.eastmoney.com/news/20261227204631350718850",
+      "id": "ce4ad70c08e367f7",
+      "title": "周末吹爆了，今天怎么走？",
+      "url": "http://caifuhao.eastmoney.com/news/20261228064735906697800",
       "source": "今日热榜-股吧",
       "source_type": "热榜",
       "rank": 1,
-      "extra": "356",
+      "extra": "2.1万",
       "heat": {
-        "value": 356,
-        "unit": "",
-        "raw": "356"
+        "value": 21000,
+        "unit": "万",
+        "raw": "2.1万"
       },
       "published_at": ""
     },
     {
-      "id": "76543e55d9b12f1a",
-      "title": "国家队砸了近万亿，A股为何还是跌？",
-      "url": "http://caifuhao.eastmoney.com/news/20261227084318136465030",
+      "id": "244c4a14323f4bf7",
+      "title": "周末都是利好，周一能涨吗？",
+      "url": "http://caifuhao.eastmoney.com/news/20261228062555606164950",
       "source": "今日热榜-股吧",
       "source_type": "热榜",
       "rank": 2,
-      "extra": "1.2万",
+      "extra": "4906",
       "heat": {
-        "value": 12000,
-        "unit": "万",
-        "raw": "1.2万"
-      },
-      "published_at": ""
-    },
-    {
-      "id": "956804cb231ab26c",
-      "title": "创新药自主定价新规下，百济神州竟然有四款在研产品可以打到100分！！！",
-      "url": "http://caifuhao.eastmoney.com/news/20261227224025342517340",
-      "source": "今日热榜-股吧",
-      "source_type": "热榜",
-      "rank": 3,
-      "extra": "250",
-      "heat": {
-        "value": 250,
+        "value": 4906,
         "unit": "",
-        "raw": "250"
-      },
-      "published_at": ""
-    },
-    {
-      "id": "a0e580954921186a",
-      "title": "周末酝酿。",
-      "url": "http://caifuhao.eastmoney.com/news/20261227213241282267560",
-      "source": "今日热榜-股吧",
-      "source_type": "热榜",
-      "rank": 4,
-      "extra": "7337",
-      "heat": {
-        "value": 7337,
-        "unit": "",
-        "raw": "7337"
-      },
-      "published_at": ""
-    },
-    {
-      "id": "2eba5a92614fad58",
-      "title": "牢记地量后的市场规律",
-      "url": "http://caifuhao.eastmoney.com/news/20261227212200468643550",
-      "source": "今日热榜-股吧",
-      "source_type": "热榜",
-      "rank": 5,
-      "extra": "1600",
-      "heat": {
-        "value": 1600,
-        "unit": "",
-        "raw": "1600"
+        "raw": "4906"
       },
       "published_at": ""
     },
@@ -3678,102 +3663,72 @@
       "url": "http://caifuhao.eastmoney.com/news/20261227171119217358820",
       "source": "今日热榜-股吧",
       "source_type": "热榜",
-      "rank": 6,
-      "extra": "1259",
+      "rank": 3,
+      "extra": "1436",
       "heat": {
-        "value": 1259,
+        "value": 1436,
         "unit": "",
-        "raw": "1259"
+        "raw": "1436"
       },
       "published_at": ""
     },
     {
-      "id": "65130a1c742b6300",
-      "title": "聊聊量子科技能否成为跨年行情主线？（重大改编文字版）",
-      "url": "http://caifuhao.eastmoney.com/news/20261227222746154319560",
+      "id": "5dafdc10759afb78",
+      "title": "12月28日重要财经资讯汇总",
+      "url": "http://caifuhao.eastmoney.com/news/20261228062239088065300",
+      "source": "今日热榜-股吧",
+      "source_type": "热榜",
+      "rank": 4,
+      "extra": "944",
+      "heat": {
+        "value": 944,
+        "unit": "",
+        "raw": "944"
+      },
+      "published_at": ""
+    },
+    {
+      "id": "30290b767ce66010",
+      "title": "【新债申购】金海转债，12月28日申购提醒与分析！",
+      "url": "http://caifuhao.eastmoney.com/news/20261227204631350718850",
+      "source": "今日热榜-股吧",
+      "source_type": "热榜",
+      "rank": 5,
+      "extra": "682",
+      "heat": {
+        "value": 682,
+        "unit": "",
+        "raw": "682"
+      },
+      "published_at": ""
+    },
+    {
+      "id": "76543e55d9b12f1a",
+      "title": "国家队砸了近万亿，A股为何还是跌？",
+      "url": "http://caifuhao.eastmoney.com/news/20261227084318136465030",
+      "source": "今日热榜-股吧",
+      "source_type": "热榜",
+      "rank": 6,
+      "extra": "1.3万",
+      "heat": {
+        "value": 13000,
+        "unit": "万",
+        "raw": "1.3万"
+      },
+      "published_at": ""
+    },
+    {
+      "id": "956804cb231ab26c",
+      "title": "创新药自主定价新规下，百济神州竟然有四款在研产品可以打到100分！！！",
+      "url": "http://caifuhao.eastmoney.com/news/20261227224025342517340",
       "source": "今日热榜-股吧",
       "source_type": "热榜",
       "rank": 7,
-      "extra": "772",
+      "extra": "488",
       "heat": {
-        "value": 772,
+        "value": 488,
         "unit": "",
-        "raw": "772"
-      },
-      "published_at": ""
-    },
-    {
-      "id": "b81d112375055701",
-      "title": "X额宝跌到0.74%，一半收益被费率拿走了",
-      "url": "http://caifuhao.eastmoney.com/news/20261227180159631747000",
-      "source": "今日热榜-股吧",
-      "source_type": "热榜",
-      "rank": 8,
-      "extra": "263",
-      "heat": {
-        "value": 263,
-        "unit": "",
-        "raw": "263"
-      },
-      "published_at": ""
-    },
-    {
-      "id": "d34cd2186cabc145",
-      "title": "当前的股市处在什么阶段（特定阶段的股市可以预判）",
-      "url": "http://caifuhao.eastmoney.com/news/20261227122621889779270",
-      "source": "今日热榜-股吧",
-      "source_type": "热榜",
-      "rank": 9,
-      "extra": "2381",
-      "heat": {
-        "value": 2381,
-        "unit": "",
-        "raw": "2381"
-      },
-      "published_at": ""
-    },
-    {
-      "id": "3196db44e0b6d50f",
-      "title": "第288期【2026.12.25】周总结",
-      "url": "http://caifuhao.eastmoney.com/news/20261227192133695151380",
-      "source": "今日热榜-股吧",
-      "source_type": "热榜",
-      "rank": 10,
-      "extra": "500",
-      "heat": {
-        "value": 500,
-        "unit": "",
-        "raw": "500"
-      },
-      "published_at": ""
-    },
-    {
-      "id": "7343a52ff9f940b1",
-      "title": "今年回撤210万，就剩四天了~（周报377期）",
-      "url": "http://caifuhao.eastmoney.com/news/20261227174112753474750",
-      "source": "今日热榜-股吧",
-      "source_type": "热榜",
-      "rank": 11,
-      "extra": "339",
-      "heat": {
-        "value": 339,
-        "unit": "",
-        "raw": "339"
-      },
-      "published_at": ""
-    },
-    {
-      "id": "539e4a9fe6025772",
-      "title": "百万元神药进医保，CAR-T产业链拆解（附股）",
-      "url": "http://caifuhao.eastmoney.com/news/20261227170955180141720",
-      "source": "今日热榜-股吧",
-      "source_type": "热榜",
-      "rank": 12,
-      "extra": "560",
-      "heat": {
-        "value": 560,
-        "unit": "",
-        "raw": "560"
+        "raw": "488"
       },
       "published_at": ""
     },
@@ -3783,12 +3738,42 @@
       "url": "http://caifuhao.eastmoney.com/news/20261227234125867077190",
       "source": "今日热榜-股吧",
       "source_type": "热榜",
-      "rank": 13,
-      "extra": "139",
+      "rank": 8,
+      "extra": "434",
       "heat": {
-        "value": 139,
+        "value": 434,
         "unit": "",
-        "raw": "139"
+        "raw": "434"
+      },
+      "published_at": ""
+    },
+    {
+      "id": "a0e580954921186a",
+      "title": "周末酝酿。",
+      "url": "http://caifuhao.eastmoney.com/news/20261227213241282267560",
+      "source": "今日热榜-股吧",
+      "source_type": "热榜",
+      "rank": 9,
+      "extra": "8596",
+      "heat": {
+        "value": 8596,
+        "unit": "",
+        "raw": "8596"
+      },
+      "published_at": ""
+    },
+    {
+      "id": "2eba5a92614fad58",
+      "title": "牢记地量后的市场规律",
+      "url": "http://caifuhao.eastmoney.com/news/20261227212200468643550",
+      "source": "今日热榜-股吧",
+      "source_type": "热榜",
+      "rank": 10,
+      "extra": "2300",
+      "heat": {
+        "value": 2300,
+        "unit": "",
+        "raw": "2300"
       },
       "published_at": ""
     },
@@ -3798,27 +3783,72 @@
       "url": "http://caifuhao.eastmoney.com/news/20261227234214792852760",
       "source": "今日热榜-股吧",
       "source_type": "热榜",
-      "rank": 14,
-      "extra": "54",
+      "rank": 11,
+      "extra": "115",
       "heat": {
-        "value": 54,
+        "value": 115,
         "unit": "",
-        "raw": "54"
+        "raw": "115"
       },
       "published_at": ""
     },
     {
-      "id": "43969114945e7419",
-      "title": "大睡理论没错，但多数人没资格睡下去",
-      "url": "http://caifuhao.eastmoney.com/news/20261227194855823913360",
+      "id": "85b26e6449b3ae38",
+      "title": "不装了——10日狂抛4000亿，周五A股下跌的原因找到了",
+      "url": "http://caifuhao.eastmoney.com/news/20261227185113777726710",
+      "source": "今日热榜-股吧",
+      "source_type": "热榜",
+      "rank": 12,
+      "extra": "1.1万",
+      "heat": {
+        "value": 11000,
+        "unit": "万",
+        "raw": "1.1万"
+      },
+      "published_at": ""
+    },
+    {
+      "id": "66693f5833099e21",
+      "title": "巴菲特13亿美元投资可口可乐，年收8.5亿分红，给我们带来什么启示？",
+      "url": "http://caifuhao.eastmoney.com/news/20261228055119540886900",
+      "source": "今日热榜-股吧",
+      "source_type": "热榜",
+      "rank": 13,
+      "extra": "5484",
+      "heat": {
+        "value": 5484,
+        "unit": "",
+        "raw": "5484"
+      },
+      "published_at": ""
+    },
+    {
+      "id": "d34cd2186cabc145",
+      "title": "当前的股市处在什么阶段（特定阶段的股市可以预判）",
+      "url": "http://caifuhao.eastmoney.com/news/20261227122621889779270",
+      "source": "今日热榜-股吧",
+      "source_type": "热榜",
+      "rank": 14,
+      "extra": "2838",
+      "heat": {
+        "value": 2838,
+        "unit": "",
+        "raw": "2838"
+      },
+      "published_at": ""
+    },
+    {
+      "id": "68656ce1b385a348",
+      "title": "比亚迪再出手！地平线缺钱了？最贵的不是3.9亿",
+      "url": "http://caifuhao.eastmoney.com/news/20261228052013117524760",
       "source": "今日热榜-股吧",
       "source_type": "热榜",
       "rank": 15,
-      "extra": "58",
+      "extra": "6422",
       "heat": {
-        "value": 58,
+        "value": 6422,
         "unit": "",
-        "raw": "58"
+        "raw": "6422"
       },
       "published_at": ""
     },
@@ -3829,11 +3859,11 @@
       "source": "今日热榜-集思录",
       "source_type": "热榜",
       "rank": 1,
-      "extra": "1138",
+      "extra": "2179",
       "heat": {
-        "value": 1138,
+        "value": 2179,
         "unit": "",
-        "raw": "1138"
+        "raw": "2179"
       },
       "published_at": ""
     },
@@ -3844,26 +3874,26 @@
       "source": "今日热榜-集思录",
       "source_type": "热榜",
       "rank": 2,
-      "extra": "1571",
+      "extra": "2198",
       "heat": {
-        "value": 1571,
+        "value": 2198,
         "unit": "",
-        "raw": "1571"
+        "raw": "2198"
       },
       "published_at": ""
     },
     {
-      "id": "899bb497e1cd3b11",
-      "title": "求解惑：闻泰还有多少现金？",
-      "url": "https://www.jisilu.cn/question/528180",
+      "id": "55b1385ac6d3caa3",
+      "title": "2026年12月28日投资提示：神马股份因虚增利润受到行政处罚",
+      "url": "https://www.jisilu.cn/question/528194",
       "source": "今日热榜-集思录",
       "source_type": "热榜",
       "rank": 3,
-      "extra": "2297",
+      "extra": "2282",
       "heat": {
-        "value": 2297,
+        "value": 2282,
         "unit": "",
-        "raw": "2297"
+        "raw": "2282"
       },
       "published_at": ""
     },
@@ -3874,26 +3904,26 @@
       "source": "今日热榜-集思录",
       "source_type": "热榜",
       "rank": 4,
-      "extra": "1670",
+      "extra": "2304",
       "heat": {
-        "value": 1670,
+        "value": 2304,
         "unit": "",
-        "raw": "1670"
+        "raw": "2304"
       },
       "published_at": ""
     },
     {
-      "id": "55b1385ac6d3caa3",
-      "title": "2026年12月28日投资提示：神马股份因虚增利润受到行政处罚",
-      "url": "https://www.jisilu.cn/question/528194",
+      "id": "847b619b9ffa5f5f",
+      "title": "我已经看到好多鼓吹通22转债的帖子了",
+      "url": "https://www.jisilu.cn/question/528183",
       "source": "今日热榜-集思录",
       "source_type": "热榜",
       "rank": 5,
-      "extra": "1050",
+      "extra": "948",
       "heat": {
-        "value": 1050,
+        "value": 948,
         "unit": "",
-        "raw": "1050"
+        "raw": "948"
       },
       "published_at": ""
     },
@@ -3904,26 +3934,26 @@
       "source": "今日热榜-集思录",
       "source_type": "热榜",
       "rank": 6,
-      "extra": "1060",
+      "extra": "1171",
       "heat": {
-        "value": 1060,
+        "value": 1171,
         "unit": "",
-        "raw": "1060"
+        "raw": "1171"
       },
       "published_at": ""
     },
     {
-      "id": "847b619b9ffa5f5f",
-      "title": "我已经看到好多鼓吹通22转债的帖子了",
-      "url": "https://www.jisilu.cn/question/528183",
+      "id": "a79d687cec57096b",
+      "title": "豪迈科技的感想",
+      "url": "https://www.jisilu.cn/question/528196",
       "source": "今日热榜-集思录",
       "source_type": "热榜",
       "rank": 7,
-      "extra": "744",
+      "extra": "219",
       "heat": {
-        "value": 744,
+        "value": 219,
         "unit": "",
-        "raw": "744"
+        "raw": "219"
       },
       "published_at": ""
     },
@@ -3943,9 +3973,9 @@
       "published_at": ""
     },
     {
-      "id": "cf636a69471f6141",
-      "title": "直播丨未来20·2026 A股上市公司成长力年会",
-      "url": "https://www.yicai.com/live/103494849.html",
+      "id": "11d909d9a2948b81",
+      "title": "首席策略荟 | 驭势2027：周期寻机 跨年布局",
+      "url": "https://www.yicai.com/live/103462454.html",
       "source": "今日热榜-第一财经",
       "source_type": "热榜",
       "rank": 2,
@@ -3958,9 +3988,9 @@
       "published_at": ""
     },
     {
-      "id": "11d909d9a2948b81",
-      "title": "首席策略荟 | 驭势2027：周期寻机 跨年布局",
-      "url": "https://www.yicai.com/live/103462454.html",
+      "id": "cf636a69471f6141",
+      "title": "直播丨未来20·2026 A股上市公司成长力年会",
+      "url": "https://www.yicai.com/live/103494849.html",
       "source": "今日热榜-第一财经",
       "source_type": "热榜",
       "rank": 3,
@@ -4228,9 +4258,9 @@
       "published_at": ""
     },
     {
-      "id": "37f6a9c10425e8f4",
-      "title": "腾讯“龙虾”QClaw正式停运",
-      "url": "https://finance.eastmoney.com/a/202612243963682214.html",
+      "id": "4b05338917ec9b17",
+      "title": "特朗普发文称不会签署芯片管制法案",
+      "url": "https://finance.eastmoney.com/a/202612283965359534.html",
       "source": "东方财富-财经",
       "source_type": "财经媒体",
       "rank": 1,
@@ -4243,9 +4273,9 @@
       "published_at": ""
     },
     {
-      "id": "72f8a2f42c574b72",
-      "title": "智能驾驶再起波澜 融资客押注这些股",
-      "url": "https://finance.eastmoney.com/a/202612253963854715.html",
+      "id": "d51fc5363974c31c",
+      "title": "特朗普：法案严重损害美中关系",
+      "url": "https://finance.eastmoney.com/a/202612283965379263.html",
       "source": "东方财富-财经",
       "source_type": "财经媒体",
       "rank": 2,
@@ -4258,9 +4288,9 @@
       "published_at": ""
     },
     {
-      "id": "47d4b951c3ff6329",
-      "title": "特朗普称不会否决芯片出口管制法案",
-      "url": "https://finance.eastmoney.com/a/202612253963714930.html",
+      "id": "2401551ddee2a51a",
+      "title": "特朗普：美联储是美国最大敌人",
+      "url": "https://finance.eastmoney.com/a/202612283965385561.html",
       "source": "东方财富-财经",
       "source_type": "财经媒体",
       "rank": 3,
@@ -4273,9 +4303,24 @@
       "published_at": ""
     },
     {
-      "id": "6a54e94c465735dd",
-      "title": "稀土反制预期升温！稀土永磁价值重估",
-      "url": "https://finance.eastmoney.com/a/202612253963762911.html",
+      "id": "94a0a1040b7a9fd6",
+      "title": "AI黑客抄后门！超50家支付机构遭攻击",
+      "url": "https://finance.eastmoney.com/a/202612283965343111.html",
+      "source": "东方财富-财经",
+      "source_type": "财经媒体",
+      "rank": 4,
+      "extra": "",
+      "heat": {
+        "value": 0,
+        "unit": "",
+        "raw": ""
+      },
+      "published_at": ""
+    },
+    {
+      "id": "cbaf46ca78120779",
+      "title": "2027十大意外情境假设 AI攻击央行名列榜首",
+      "url": "https://finance.eastmoney.com/a/202612283965378168.html",
       "source": "东方财富-财经",
       "source_type": "财经媒体",
       "rank": 5,
@@ -4288,9 +4333,9 @@
       "published_at": ""
     },
     {
-      "id": "16ea114bce3acefa",
-      "title": "头部相继调价 碳纤维高端产品需求旺盛",
-      "url": "https://finance.eastmoney.com/a/202612253963704636.html",
+      "id": "bd3f7b8949e5bdc7",
+      "title": "银行加速后量子迁移",
+      "url": "https://finance.eastmoney.com/a/202612283965372278.html",
       "source": "东方财富-财经",
       "source_type": "财经媒体",
       "rank": 6,
@@ -4303,9 +4348,9 @@
       "published_at": ""
     },
     {
-      "id": "286ddf37704c78cf",
-      "title": "银行防火墙没破 多家支付机构却被AI黑客“抄后门”？知名机构紧急通知：必要时关闭银企直联支付结算服务！专家分析",
-      "url": "https://finance.eastmoney.com/a/202612273965269384.html",
+      "id": "eaf56ca843243aad",
+      "title": "国会议员警告特朗普：别卷入又一场战争",
+      "url": "https://finance.eastmoney.com/a/202612283965387728.html",
       "source": "东方财富-财经",
       "source_type": "财经媒体",
       "rank": 7,
@@ -4318,9 +4363,9 @@
       "published_at": ""
     },
     {
-      "id": "5233041e59d62b93",
-      "title": "国投策略：年底的悲观会准么？",
-      "url": "https://finance.eastmoney.com/a/202612273965259796.html",
+      "id": "f94fc8585c787a87",
+      "title": "特朗普：古巴正在生产导弹和无人机",
+      "url": "https://finance.eastmoney.com/a/202612283965382816.html",
       "source": "东方财富-财经",
       "source_type": "财经媒体",
       "rank": 8,
@@ -4333,69 +4378,9 @@
       "published_at": ""
     },
     {
-      "id": "ec2d7b26503e6470",
-      "title": "12月27日晚间上市公司利好消息一览(附名单)",
-      "url": "https://finance.eastmoney.com/a/202612273965257617.html",
-      "source": "东方财富-财经",
-      "source_type": "财经媒体",
-      "rank": 9,
-      "extra": "",
-      "heat": {
-        "value": 0,
-        "unit": "",
-        "raw": ""
-      },
-      "published_at": ""
-    },
-    {
-      "id": "f21d836fc6af930d",
-      "title": "国金策略：最乐观的人从不谈春季躁动",
-      "url": "https://finance.eastmoney.com/a/202612273965247869.html",
-      "source": "东方财富-财经",
-      "source_type": "财经媒体",
-      "rank": 10,
-      "extra": "",
-      "heat": {
-        "value": 0,
-        "unit": "",
-        "raw": ""
-      },
-      "published_at": ""
-    },
-    {
-      "id": "f6fd454e1664997f",
-      "title": "中泰策略：泛红利+科技结构性机会",
-      "url": "https://finance.eastmoney.com/a/202612273965243575.html",
-      "source": "东方财富-财经",
-      "source_type": "财经媒体",
-      "rank": 11,
-      "extra": "",
-      "heat": {
-        "value": 0,
-        "unit": "",
-        "raw": ""
-      },
-      "published_at": ""
-    },
-    {
-      "id": "7571f4e91d70b766",
-      "title": "东吴策略：下蹲蓄力 静待一个更流畅的春季躁动",
-      "url": "https://finance.eastmoney.com/a/202612273965235883.html",
-      "source": "东方财富-财经",
-      "source_type": "财经媒体",
-      "rank": 12,
-      "extra": "",
-      "heat": {
-        "value": 0,
-        "unit": "",
-        "raw": ""
-      },
-      "published_at": ""
-    },
-    {
-      "id": "85bf5ab139b092ec",
-      "title": "商务部就对美两起贸易壁垒调查有关情况答记者问",
-      "url": "https://finance.eastmoney.com/a/202612273965236060.html",
+      "id": "314238dce8ec1b3b",
+      "title": "十大券商策略：跨年筑底蓄势 春季修复逐步酝酿！先守底仓 再候成长",
+      "url": "https://finance.eastmoney.com/a/202612273965306759.html",
       "source": "东方财富-财经",
       "source_type": "财经媒体",
       "rank": 13,
@@ -4408,9 +4393,9 @@
       "published_at": ""
     },
     {
-      "id": "bad4a3aeccaa54a1",
-      "title": "广发策略：从春季躁动到四月决断的配置思路",
-      "url": "https://finance.eastmoney.com/a/202612273965229721.html",
+      "id": "2daa8d8eccfdd0a9",
+      "title": "比亚迪放大招！“智驾平权”卷向收费模式 产业链或迎放量东风(附股)",
+      "url": "https://finance.eastmoney.com/a/202612283965368764.html",
       "source": "东方财富-财经",
       "source_type": "财经媒体",
       "rank": 14,
@@ -4423,24 +4408,9 @@
       "published_at": ""
     },
     {
-      "id": "ba8da8f478cb1501",
-      "title": "中国银河策略：跨年“躁动” 博AI反弹还是红利扩散？",
-      "url": "https://finance.eastmoney.com/a/202612273965206250.html",
-      "source": "东方财富-财经",
-      "source_type": "财经媒体",
-      "rank": 15,
-      "extra": "",
-      "heat": {
-        "value": 0,
-        "unit": "",
-        "raw": ""
-      },
-      "published_at": ""
-    },
-    {
-      "id": "bb4e9e54e886bef2",
-      "title": "国家统计局：2026年1—11月份全国规模以上工业企业利润增长14.8%",
-      "url": "https://finance.eastmoney.com/a/202612273965166414.html",
+      "id": "1293fdc133174c9e",
+      "title": "谁在尾盘扫货宽基ETF？近万亿资金流向浮出水面",
+      "url": "https://finance.eastmoney.com/a/202612273965283794.html",
       "source": "东方财富-财经",
       "source_type": "财经媒体",
       "rank": 16,
@@ -4453,9 +4423,9 @@
       "published_at": ""
     },
     {
-      "id": "8fa4d1d62e71071c",
-      "title": "财通策略：深度价值的潮汐继续翻涌 1条隐藏线索和3个配置组合",
-      "url": "https://finance.eastmoney.com/a/202612273965201639.html",
+      "id": "e407c215e2f83da4",
+      "title": "古巴国家主席：古方不寻求战争 但也不惧怕战争",
+      "url": "https://finance.eastmoney.com/a/202612283965338774.html",
       "source": "东方财富-财经",
       "source_type": "财经媒体",
       "rank": 17,
@@ -4468,9 +4438,9 @@
       "published_at": ""
     },
     {
-      "id": "242a47d525a8f6ee",
-      "title": "国信策略：跨年行情缺席的那些年 发生了什么？",
-      "url": "https://finance.eastmoney.com/a/202612273965198942.html",
+      "id": "718630dd632e4341",
+      "title": "A股热点前瞻丨超50家支付机构相关账户疑遭AI攻击；捷龙三号一箭12星、吉利星座一期组网收官",
+      "url": "https://finance.eastmoney.com/a/202612283965382191.html",
       "source": "东方财富-财经",
       "source_type": "财经媒体",
       "rank": 18,
@@ -4483,9 +4453,9 @@
       "published_at": ""
     },
     {
-      "id": "62606ebb44833bc8",
-      "title": "十大机构论市：市场蓄势筑底 静待春季攻势",
-      "url": "https://finance.eastmoney.com/a/202612273965239769.html",
+      "id": "6ed8186150658f35",
+      "title": "2026年最后一批新股！3只细分龙头 谁是潜力大“肉签”？",
+      "url": "https://finance.eastmoney.com/a/202612283965359083.html",
       "source": "东方财富-财经",
       "source_type": "财经媒体",
       "rank": 19,
@@ -4498,9 +4468,9 @@
       "published_at": ""
     },
     {
-      "id": "e66c93f1c4ea2d18",
-      "title": "光大策略：市场蓄势筑底 静待春季攻势",
-      "url": "https://finance.eastmoney.com/a/202612273965198244.html",
+      "id": "c59f325794b12879",
+      "title": "12月28日投资日历 | 铁路客运价格规则自12月28日起施行",
+      "url": "https://finance.eastmoney.com/a/202612283965371819.html",
       "source": "东方财富-财经",
       "source_type": "财经媒体",
       "rank": 20,
@@ -4513,9 +4483,9 @@
       "published_at": ""
     },
     {
-      "id": "0af6a23fa076af10",
-      "title": "AI黑客来袭 银企直联遭攻击！多家机构紧急提示",
-      "url": "https://finance.eastmoney.com/a/202612273965260667.html",
+      "id": "797639252cb801d6",
+      "title": "12月28日集合竞价：天融信、乐凯胶片竞价涨停",
+      "url": "https://finance.eastmoney.com/a/202612283965401663.html",
       "source": "东方财富-财经",
       "source_type": "财经媒体",
       "rank": 21,
@@ -4528,24 +4498,9 @@
       "published_at": ""
     },
     {
-      "id": "4fd59f402c8a8851",
-      "title": "勒索病毒持续高发 多所高校发布紧急通知",
-      "url": "https://finance.eastmoney.com/a/202612273965194159.html",
-      "source": "东方财富-财经",
-      "source_type": "财经媒体",
-      "rank": 22,
-      "extra": "",
-      "heat": {
-        "value": 0,
-        "unit": "",
-        "raw": ""
-      },
-      "published_at": ""
-    },
-    {
-      "id": "a99217a5b281d9cd",
-      "title": "全线拉升！“女股神”突然发声！AI革命才刚刚开始",
-      "url": "https://finance.eastmoney.com/a/202612263965138981.html",
+      "id": "0098e5c296c24ea9",
+      "title": "从批量翻倍到收益回吐！2026年公募大考：风格漂移难解 信任修复道阻且长",
+      "url": "https://finance.eastmoney.com/a/202612283965364079.html",
       "source": "东方财富-财经",
       "source_type": "财经媒体",
       "rank": 23,
@@ -4558,9 +4513,9 @@
       "published_at": ""
     },
     {
-      "id": "d29a0ba924b7a4b3",
-      "title": "开源策略：当一致预期过于一致",
-      "url": "https://finance.eastmoney.com/a/202612273965193657.html",
+      "id": "14e9632abfa171e2",
+      "title": "东方财富财经早餐 12月28日周一",
+      "url": "https://finance.eastmoney.com/a/202612273965277927.html",
       "source": "东方财富-财经",
       "source_type": "财经媒体",
       "rank": 24,
@@ -4573,9 +4528,9 @@
       "published_at": ""
     },
     {
-      "id": "16a471aedaa86c2f",
-      "title": "12月27日晚间沪深上市公司重大事项公告最新快递",
-      "url": "https://finance.eastmoney.com/a/202612273965253897.html",
+      "id": "93dfe9e62eed9ca8",
+      "title": "12月28日国内四大证券报纸、重要财经媒体头版头条内容精华摘要",
+      "url": "https://finance.eastmoney.com/a/202612283965338323.html",
       "source": "东方财富-财经",
       "source_type": "财经媒体",
       "rank": 25,
@@ -4588,9 +4543,9 @@
       "published_at": ""
     },
     {
-      "id": "17332f2ee1627af7",
-      "title": "危险：ERP、财务软件与银行直连的安全被AI攻破了！",
-      "url": "https://finance.eastmoney.com/a/202612273965154047.html",
+      "id": "9615aee2e1e33cc0",
+      "title": "华尔街迎来全年收官周：美联储12月纪要成最大看点？",
+      "url": "https://finance.eastmoney.com/a/202612283965382418.html",
       "source": "东方财富-财经",
       "source_type": "财经媒体",
       "rank": 26,
@@ -4603,9 +4558,9 @@
       "published_at": ""
     },
     {
-      "id": "edf3cd6443795360",
-      "title": "SK海力士宣布完成HBM4E的研发并启动量产",
-      "url": "https://finance.eastmoney.com/a/202612273965154597.html",
+      "id": "a7ea3d0f9d8f7222",
+      "title": "198亿净流入股票ETF！上周五ETF资金都买了什么？",
+      "url": "https://finance.eastmoney.com/a/202612283965369911.html",
       "source": "东方财富-财经",
       "source_type": "财经媒体",
       "rank": 27,
@@ -4618,9 +4573,24 @@
       "published_at": ""
     },
     {
-      "id": "8db93a7704579fa7",
-      "title": "12月27日晚间央视新闻联播要闻集锦",
-      "url": "https://finance.eastmoney.com/a/202612273965265057.html",
+      "id": "53e9377c5b73d670",
+      "title": "高股息+高成长+高盈利 这12股超跌！",
+      "url": "https://finance.eastmoney.com/a/202612283965362895.html",
+      "source": "东方财富-财经",
+      "source_type": "财经媒体",
+      "rank": 28,
+      "extra": "",
+      "heat": {
+        "value": 0,
+        "unit": "",
+        "raw": ""
+      },
+      "published_at": ""
+    },
+    {
+      "id": "2d98686e9456783c",
+      "title": "IPO周报｜2026年最后一周新股申购“三连发” 均为细分行业龙头",
+      "url": "https://finance.eastmoney.com/a/202612283965374290.html",
       "source": "东方财富-财经",
       "source_type": "财经媒体",
       "rank": 29,
@@ -4633,9 +4603,9 @@
       "published_at": ""
     },
     {
-      "id": "4741760336317111",
-      "title": "一周大涨近40% 人形机器人“卖铲子”概念火了",
-      "url": "https://finance.eastmoney.com/a/202612273965154398.html",
+      "id": "8abae19ae7fb38b1",
+      "title": "美国参议员质问奥特曼：囤枪、黄金和防毒面具 你们知道什么我们不知道的事？",
+      "url": "https://finance.eastmoney.com/a/202612283965390094.html",
       "source": "东方财富-财经",
       "source_type": "财经媒体",
       "rank": 30,
@@ -4693,12 +4663,147 @@
       "published_at": ""
     },
     {
+      "id": "da4f3e184f8cab7c",
+      "title": "海尔消金以AI创新夯实消费金融技术底座",
+      "url": "https://finance.eastmoney.com/a/202612283965403411.html",
+      "source": "东方财富-银行",
+      "source_type": "财经媒体",
+      "rank": 5,
+      "extra": "",
+      "heat": {
+        "value": 0,
+        "unit": "",
+        "raw": ""
+      },
+      "published_at": ""
+    },
+    {
+      "id": "c84b1cb1033dc9d2",
+      "title": "中信证券：银行板块资金面积极，配置价值延续",
+      "url": "https://finance.eastmoney.com/a/202612283965373669.html",
+      "source": "东方财富-银行",
+      "source_type": "财经媒体",
+      "rank": 6,
+      "extra": "",
+      "heat": {
+        "value": 0,
+        "unit": "",
+        "raw": ""
+      },
+      "published_at": ""
+    },
+    {
+      "id": "d12b911507e092c2",
+      "title": "多家支付机构银企直连端口遭入侵；SK海力士宣布完成HBM4E的研发并提前启动量产｜全球科技早参",
+      "url": "https://finance.eastmoney.com/a/202612283965370281.html",
+      "source": "东方财富-银行",
+      "source_type": "财经媒体",
+      "rank": 7,
+      "extra": "",
+      "heat": {
+        "value": 0,
+        "unit": "",
+        "raw": ""
+      },
+      "published_at": ""
+    },
+    {
+      "id": "f0dc4a6f43b7d4bc",
+      "title": "马来亚银行新加坡分行遭网安事件，逾千人受影响、138人被转走共计超17万美元",
+      "url": "https://finance.eastmoney.com/a/202612283965360727.html",
+      "source": "东方财富-银行",
+      "source_type": "财经媒体",
+      "rank": 8,
+      "extra": "",
+      "heat": {
+        "value": 0,
+        "unit": "",
+        "raw": ""
+      },
+      "published_at": ""
+    },
+    {
+      "id": "089af98303ec3624",
+      "title": "以稳为要 AI安全概念持续活跃 | 权益市场周报",
+      "url": "https://finance.eastmoney.com/a/202612283965369579.html",
+      "source": "东方财富-银行",
+      "source_type": "财经媒体",
+      "rank": 9,
+      "extra": "",
+      "heat": {
+        "value": 0,
+        "unit": "",
+        "raw": ""
+      },
+      "published_at": ""
+    },
+    {
+      "id": "aedf98542e0502ee",
+      "title": "《上海为什么越来越酷》第二季收官，金融人帮千家科技企业拿到500亿元贷款",
+      "url": "https://finance.eastmoney.com/a/202612283965356843.html",
+      "source": "东方财富-银行",
+      "source_type": "财经媒体",
+      "rank": 10,
+      "extra": "",
+      "heat": {
+        "value": 0,
+        "unit": "",
+        "raw": ""
+      },
+      "published_at": ""
+    },
+    {
+      "id": "81987d004b05f26d",
+      "title": "打通科技型企业融资堵点",
+      "url": "https://finance.eastmoney.com/a/202612283965341417.html",
+      "source": "东方财富-银行",
+      "source_type": "财经媒体",
+      "rank": 11,
+      "extra": "",
+      "heat": {
+        "value": 0,
+        "unit": "",
+        "raw": ""
+      },
+      "published_at": ""
+    },
+    {
+      "id": "95b6877764aff8eb",
+      "title": "金融消费投诉“办结”不是句号",
+      "url": "https://finance.eastmoney.com/a/202612283965345955.html",
+      "source": "东方财富-银行",
+      "source_type": "财经媒体",
+      "rank": 12,
+      "extra": "",
+      "heat": {
+        "value": 0,
+        "unit": "",
+        "raw": ""
+      },
+      "published_at": ""
+    },
+    {
+      "id": "a00a99cc43420b5b",
+      "title": "中小银行揽储旺季反向降息",
+      "url": "https://finance.eastmoney.com/a/202612283965341753.html",
+      "source": "东方财富-银行",
+      "source_type": "财经媒体",
+      "rank": 13,
+      "extra": "",
+      "heat": {
+        "value": 0,
+        "unit": "",
+        "raw": ""
+      },
+      "published_at": ""
+    },
+    {
       "id": "f5b8637b71f2b5ef",
       "title": "总行级战略签约密集落地 银行同业合作转向“能力共建”",
       "url": "https://finance.eastmoney.com/a/202612283965333216.html",
       "source": "东方财富-银行",
       "source_type": "财经媒体",
-      "rank": 4,
+      "rank": 14,
       "extra": "",
       "heat": {
         "value": 0,
@@ -4713,7 +4818,7 @@
       "url": "https://finance.eastmoney.com/a/202612283965323637.html",
       "source": "东方财富-银行",
       "source_type": "财经媒体",
-      "rank": 5,
+      "rank": 15,
       "extra": "",
       "heat": {
         "value": 0,
@@ -4728,7 +4833,7 @@
       "url": "https://finance.eastmoney.com/a/202612283965322920.html",
       "source": "东方财富-银行",
       "source_type": "财经媒体",
-      "rank": 6,
+      "rank": 16,
       "extra": "",
       "heat": {
         "value": 0,
@@ -4743,7 +4848,7 @@
       "url": "https://finance.eastmoney.com/a/202612273965278315.html",
       "source": "东方财富-银行",
       "source_type": "财经媒体",
-      "rank": 7,
+      "rank": 17,
       "extra": "",
       "heat": {
         "value": 0,
@@ -4758,7 +4863,7 @@
       "url": "https://finance.eastmoney.com/a/202612273965290037.html",
       "source": "东方财富-银行",
       "source_type": "财经媒体",
-      "rank": 8,
+      "rank": 18,
       "extra": "",
       "heat": {
         "value": 0,
@@ -4773,7 +4878,7 @@
       "url": "https://finance.eastmoney.com/a/202612273965290441.html",
       "source": "东方财富-银行",
       "source_type": "财经媒体",
-      "rank": 9,
+      "rank": 19,
       "extra": "",
       "heat": {
         "value": 0,
@@ -4788,7 +4893,7 @@
       "url": "https://finance.eastmoney.com/a/202612273965300840.html",
       "source": "东方财富-银行",
       "source_type": "财经媒体",
-      "rank": 10,
+      "rank": 20,
       "extra": "",
       "heat": {
         "value": 0,
@@ -4803,7 +4908,7 @@
       "url": "https://finance.eastmoney.com/a/202612273965265311.html",
       "source": "东方财富-银行",
       "source_type": "财经媒体",
-      "rank": 11,
+      "rank": 21,
       "extra": "",
       "heat": {
         "value": 0,
@@ -4816,156 +4921,6 @@
       "id": "0b42ae21b8528bfb",
       "title": "顺德农商银行换帅！李宜心辞任，肖光代为履行董事长职责",
       "url": "https://finance.eastmoney.com/a/202612273965301380.html",
-      "source": "东方财富-银行",
-      "source_type": "财经媒体",
-      "rank": 12,
-      "extra": "",
-      "heat": {
-        "value": 0,
-        "unit": "",
-        "raw": ""
-      },
-      "published_at": ""
-    },
-    {
-      "id": "4c58279f55019a32",
-      "title": "农业银行：完成发行200亿元总损失吸收能力非资本债券",
-      "url": "https://finance.eastmoney.com/a/202612273965271357.html",
-      "source": "东方财富-银行",
-      "source_type": "财经媒体",
-      "rank": 13,
-      "extra": "",
-      "heat": {
-        "value": 0,
-        "unit": "",
-        "raw": ""
-      },
-      "published_at": ""
-    },
-    {
-      "id": "8c5569c811c4070f",
-      "title": "安徽合力：使用2亿元闲置募集资金购买结构性存款",
-      "url": "https://finance.eastmoney.com/a/202612273965252166.html",
-      "source": "东方财富-银行",
-      "source_type": "财经媒体",
-      "rank": 14,
-      "extra": "",
-      "heat": {
-        "value": 0,
-        "unit": "",
-        "raw": ""
-      },
-      "published_at": ""
-    },
-    {
-      "id": "3632ff386f2d32de",
-      "title": "业内辟谣“经营贷倒查十年”",
-      "url": "https://finance.eastmoney.com/a/202612273965302458.html",
-      "source": "东方财富-银行",
-      "source_type": "财经媒体",
-      "rank": 15,
-      "extra": "",
-      "heat": {
-        "value": 0,
-        "unit": "",
-        "raw": ""
-      },
-      "published_at": ""
-    },
-    {
-      "id": "64cbeaa9d5fe03b5",
-      "title": "多家支付机构银企直联端口遭入侵？有机构回应：近期确实受到攻击",
-      "url": "https://finance.eastmoney.com/a/202612273965270023.html",
-      "source": "东方财富-银行",
-      "source_type": "财经媒体",
-      "rank": 16,
-      "extra": "",
-      "heat": {
-        "value": 0,
-        "unit": "",
-        "raw": ""
-      },
-      "published_at": ""
-    },
-    {
-      "id": "575015bb8e7aa9e1",
-      "title": "【财富周刊】全球ETF市场加速扩容，2027年贵金属纪念币项目发行计划公布",
-      "url": "https://finance.eastmoney.com/a/202612273965302742.html",
-      "source": "东方财富-银行",
-      "source_type": "财经媒体",
-      "rank": 17,
-      "extra": "",
-      "heat": {
-        "value": 0,
-        "unit": "",
-        "raw": ""
-      },
-      "published_at": ""
-    },
-    {
-      "id": "721aea81ce956aaf",
-      "title": "光大证券：溢价增资、有限摊薄 六大行注资收官",
-      "url": "https://finance.eastmoney.com/a/202612273965241162.html",
-      "source": "东方财富-银行",
-      "source_type": "财经媒体",
-      "rank": 18,
-      "extra": "",
-      "heat": {
-        "value": 0,
-        "unit": "",
-        "raw": ""
-      },
-      "published_at": ""
-    },
-    {
-      "id": "9bfd99b380466322",
-      "title": "开源证券2027年银行配债展望：重拾定价权",
-      "url": "https://finance.eastmoney.com/a/202612273965294359.html",
-      "source": "东方财富-银行",
-      "source_type": "财经媒体",
-      "rank": 19,
-      "extra": "",
-      "heat": {
-        "value": 0,
-        "unit": "",
-        "raw": ""
-      },
-      "published_at": ""
-    },
-    {
-      "id": "dd392157aef05baa",
-      "title": "华泰证券：从变局到新局看银行金融投资再平衡",
-      "url": "https://finance.eastmoney.com/a/202612273965240489.html",
-      "source": "东方财富-银行",
-      "source_type": "财经媒体",
-      "rank": 20,
-      "extra": "",
-      "heat": {
-        "value": 0,
-        "unit": "",
-        "raw": ""
-      },
-      "published_at": ""
-    },
-    {
-      "id": "221eb9307d703b85",
-      "title": "中国工商银行河北分行原党委委员、副行长李明海接受纪律审查和监察调查",
-      "url": "https://finance.eastmoney.com/a/202612273965240386.html",
-      "source": "东方财富-银行",
-      "source_type": "财经媒体",
-      "rank": 21,
-      "extra": "",
-      "heat": {
-        "value": 0,
-        "unit": "",
-        "raw": ""
-      },
-      "published_at": ""
-    },
-    {
-      "id": "7e5a4e8aaa5b79e7",
-      "title": "两家支付公司，同日被罚！",
-      "url": "https://finance.eastmoney.com/a/202612273965236847.html",
       "source": "东方财富-银行",
       "source_type": "财经媒体",
       "rank": 22,
@@ -5173,12 +5128,27 @@
       "published_at": ""
     },
     {
+      "id": "e991bae4b9338a3d",
+      "title": "招商系两大险企迎人事变局：一家总经理落定，一家公开招聘副总",
+      "url": "https://finance.eastmoney.com/a/202612283965394187.html",
+      "source": "东方财富-保险",
+      "source_type": "财经媒体",
+      "rank": 6,
+      "extra": "",
+      "heat": {
+        "value": 0,
+        "unit": "",
+        "raw": ""
+      },
+      "published_at": ""
+    },
+    {
       "id": "3da5af45633e3c2c",
       "title": "壹快评｜多地提高医保最低缴费年限，政策调整还须补上这一课",
       "url": "https://finance.eastmoney.com/a/202612273965237227.html",
       "source": "东方财富-保险",
       "source_type": "财经媒体",
-      "rank": 7,
+      "rank": 9,
       "extra": "",
       "heat": {
         "value": 0,
@@ -5193,7 +5163,7 @@
       "url": "https://finance.eastmoney.com/a/202612273965186123.html",
       "source": "东方财富-保险",
       "source_type": "财经媒体",
-      "rank": 8,
+      "rank": 10,
       "extra": "",
       "heat": {
         "value": 0,
@@ -5208,7 +5178,7 @@
       "url": "https://finance.eastmoney.com/a/202612273965186464.html",
       "source": "东方财富-保险",
       "source_type": "财经媒体",
-      "rank": 9,
+      "rank": 11,
       "extra": "",
       "heat": {
         "value": 0,
@@ -5223,7 +5193,7 @@
       "url": "https://finance.eastmoney.com/a/202612273965177721.html",
       "source": "东方财富-保险",
       "source_type": "财经媒体",
-      "rank": 10,
+      "rank": 12,
       "extra": "",
       "heat": {
         "value": 0,
@@ -5238,7 +5208,7 @@
       "url": "http://so.eastmoney.com/news/s?keyword=%e7%91%9e%e5%a3%ab%e5%86%8d%e4%bf%9d%e9%99%a9%e8%82%a1%e4%bb%bd%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8",
       "source": "东方财富-保险",
       "source_type": "财经媒体",
-      "rank": 11,
+      "rank": 13,
       "extra": "",
       "heat": {
         "value": 0,
@@ -5253,7 +5223,7 @@
       "url": "https://finance.eastmoney.com/a/202612273965174062.html",
       "source": "东方财富-保险",
       "source_type": "财经媒体",
-      "rank": 12,
+      "rank": 14,
       "extra": "",
       "heat": {
         "value": 0,
@@ -5268,7 +5238,7 @@
       "url": "https://finance.eastmoney.com/a/202612273965146838.html",
       "source": "东方财富-保险",
       "source_type": "财经媒体",
-      "rank": 13,
+      "rank": 15,
       "extra": "",
       "heat": {
         "value": 0,
@@ -5283,7 +5253,7 @@
       "url": "https://finance.eastmoney.com/a/202612263965124529.html",
       "source": "东方财富-保险",
       "source_type": "财经媒体",
-      "rank": 15,
+      "rank": 17,
       "extra": "",
       "heat": {
         "value": 0,
@@ -5298,7 +5268,7 @@
       "url": "https://finance.eastmoney.com/a/202612263965111032.html",
       "source": "东方财富-保险",
       "source_type": "财经媒体",
-      "rank": 16,
+      "rank": 18,
       "extra": "",
       "heat": {
         "value": 0,
@@ -5313,7 +5283,7 @@
       "url": "https://finance.eastmoney.com/a/202612263965101574.html",
       "source": "东方财富-保险",
       "source_type": "财经媒体",
-      "rank": 17,
+      "rank": 19,
       "extra": "",
       "heat": {
         "value": 0,
@@ -5328,7 +5298,7 @@
       "url": "https://finance.eastmoney.com/a/202612263965098882.html",
       "source": "东方财富-保险",
       "source_type": "财经媒体",
-      "rank": 18,
+      "rank": 20,
       "extra": "",
       "heat": {
         "value": 0,
@@ -5343,7 +5313,7 @@
       "url": "https://finance.eastmoney.com/a/202612263964906914.html",
       "source": "东方财富-保险",
       "source_type": "财经媒体",
-      "rank": 19,
+      "rank": 21,
       "extra": "",
       "heat": {
         "value": 0,
@@ -5358,7 +5328,7 @@
       "url": "https://finance.eastmoney.com/a/202612263964896517.html",
       "source": "东方财富-保险",
       "source_type": "财经媒体",
-      "rank": 20,
+      "rank": 22,
       "extra": "",
       "heat": {
         "value": 0,
@@ -5371,36 +5341,6 @@
       "id": "fa3d7be3761c012a",
       "title": "保险“开门红”激战正酣：大单频现 银保发力",
       "url": "https://finance.eastmoney.com/a/202612263964701452.html",
-      "source": "东方财富-保险",
-      "source_type": "财经媒体",
-      "rank": 21,
-      "extra": "",
-      "heat": {
-        "value": 0,
-        "unit": "",
-        "raw": ""
-      },
-      "published_at": ""
-    },
-    {
-      "id": "c0e6e18ede800bb6",
-      "title": "头部寿险保证利率压降 银保渠道高收益模式迎拐点",
-      "url": "https://finance.eastmoney.com/a/202612263964702456.html",
-      "source": "东方财富-保险",
-      "source_type": "财经媒体",
-      "rank": 22,
-      "extra": "",
-      "heat": {
-        "value": 0,
-        "unit": "",
-        "raw": ""
-      },
-      "published_at": ""
-    },
-    {
-      "id": "302c9ddc7410951c",
-      "title": "600亿元保费跨阶后 人保健康迎接增长新考题",
-      "url": "https://finance.eastmoney.com/a/202612263964701345.html",
       "source": "东方财富-保险",
       "source_type": "财经媒体",
       "rank": 23,
@@ -5503,9 +5443,24 @@
       "published_at": ""
     },
     {
-      "id": "61cb0245f2c66045",
-      "title": "中证协最新报告！涉及“国家队”持仓",
-      "url": "https://finance.eastmoney.com/a/202612273965161172.html",
+      "id": "fc2324239bc62e32",
+      "title": "12月27日晚间沪深上市公司重大事项公告最新快递",
+      "url": "https://finance.eastmoney.com/a/202612273965253897.html",
+      "source": "东方财富-证券",
+      "source_type": "财经媒体",
+      "rank": 1,
+      "extra": "",
+      "heat": {
+        "value": 0,
+        "unit": "",
+        "raw": ""
+      },
+      "published_at": ""
+    },
+    {
+      "id": "99250dbed1fa5c38",
+      "title": "AI黑客来袭 银企直联遭攻击！多家机构紧急提示",
+      "url": "https://finance.eastmoney.com/a/202612273965260667.html",
       "source": "东方财富-证券",
       "source_type": "财经媒体",
       "rank": 3,
@@ -5518,12 +5473,12 @@
       "published_at": ""
     },
     {
-      "id": "b93c6c5773a09be9",
-      "title": "马斯克称巴菲特遗产安排令人不安",
-      "url": "https://finance.eastmoney.com/a/202612273965166865.html",
+      "id": "6203e05844600335",
+      "title": "百余家公司被立案、16倍“妖股”遭重罚 2026上市公司再遇强监管",
+      "url": "https://finance.eastmoney.com/a/202612273965259913.html",
       "source": "东方财富-证券",
       "source_type": "财经媒体",
-      "rank": 4,
+      "rank": 5,
       "extra": "",
       "heat": {
         "value": 0,
@@ -5538,7 +5493,52 @@
       "url": "https://finance.eastmoney.com/a/202612273965175284.html",
       "source": "东方财富-证券",
       "source_type": "财经媒体",
+      "rank": 6,
+      "extra": "",
+      "heat": {
+        "value": 0,
+        "unit": "",
+        "raw": ""
+      },
+      "published_at": ""
+    },
+    {
+      "id": "a4d79059ddea360d",
+      "title": "如何做好家庭资产规划？读懂波动，找到适配自己的理财方案｜对话《截胡不截财》Jeff × 亘曦资产洪慧梅",
+      "url": "https://finance.eastmoney.com/a/202611133930924997.html",
+      "source": "东方财富-证券",
+      "source_type": "财经媒体",
       "rank": 9,
+      "extra": "",
+      "heat": {
+        "value": 0,
+        "unit": "",
+        "raw": ""
+      },
+      "published_at": ""
+    },
+    {
+      "id": "9a5311d127871ca1",
+      "title": "全球资产配置入门，港股通投资必备认知：为什么不能照搬A股思路？｜对话香港交易所Elena × 望京博格",
+      "url": "https://finance.eastmoney.com/a/202610233906672760.html",
+      "source": "东方财富-证券",
+      "source_type": "财经媒体",
+      "rank": 10,
+      "extra": "",
+      "heat": {
+        "value": 0,
+        "unit": "",
+        "raw": ""
+      },
+      "published_at": ""
+    },
+    {
+      "id": "a24069235a95af57",
+      "title": "AI黑客“抄后门”！超50家支付机构遭攻击",
+      "url": "https://topic.eastmoney.com/detail/aihkgjyhzl.html",
+      "source": "东方财富-证券",
+      "source_type": "财经媒体",
+      "rank": 11,
       "extra": "",
       "heat": {
         "value": 0,
